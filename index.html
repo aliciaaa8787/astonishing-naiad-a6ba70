@@ -1,0 +1,2304 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><script type='text/javascript' nonce='TD3/ibQSa3wU9j0l6L6acw==' src='https://contribution.usercontent.google.com/YQOQnLEicxWvokPDb9ZdNPMfFcY1rhFNtT_xUf_V1JF-x6XEFtWJgXgBc9drkEONMBW3Ab72nVfvpnroH1GbYmefb1xRXfGallWYdOuZq1p6kByzIOIZe2dK65C3B0tS_0_vDZ8TxvtokBUxsCcSQ0P_0GEENZ2CEt2thExqm9rrfqAdePB2eVNrcr8B-DNEUzbzVq1wT3Duiaf6yT42Ly1fZYVXq7ePnqWtxqv6k23WK53yV-KQv2yAr2sgYgjHqcw4fOSwMGaZ_k-iuoJxMaHuswGqEQSN048CAODpEp3OLcRGKr8YsdISz1lTwGrHcwr1yBfyCs2gC2PizJH9pK_-ng9U6Ri2X3JFjL9tnWwS6hn-l5sD0iBovSuA3l_l011bg42oTjjUpL883_OzjcOllw1pFJv4vjZXtXM21RkRLKUwsKdMlipY7MB4R8g-5CGiLTbvVjNr2u7at8uYJ59qDHb91mduJ5-tzHV9XhDJdWO4-byN7V_zdjAgHg05m1wK5v8pX3oEAa6U1D51Dt9xMOrXXbDSipkO2sH8pX6Sa1m-9-eiXmy8x-34HYWS-hnyChgu7eoFHV6Y9WUF0xxFsTBOQKknCd4_YJ2QhJsBWrcWs8NhwfaRt8DeBkBdUaeMeqbrT9CoIefeWVhaiUwU0fJzxGTBs5RsSbJ2vCNDzpykiLfgcDVyA8wAfBwEtitUS22Edh8jqXfYmmffbJm5ANgOEDQwWg'></script><script type='text/javascript' nonce='D+GFZ70adJ81jEZ5Sl52Tg==' src='https://contribution.usercontent.google.com/_ZEra2l2xCvWnkDrdljDXnXsrco56H1-wifVowNYPtUawvPgKb0G8DpiD_NkCQ5CTxcikmgSjOS69y5Ed8alEtSTIq-ddR1h-5C9bg8ocVljH3G2T8qVuNMhIFbfykMRhszWERyJtBN1OM3529rTPhfo5wOA9vXUMjv2dnNqO46wQA6GEIALxqX9JvLJbMlQPyNb7D0oNpvt_TPaFAMYQoVAgtZ4DrbkKP9ttA4cgXQ0Ljm8_YvMwgL3_FGKeHsD8e6QTzoXipa-cgSRC8GnCfY_N5fsrBvVkSymGYZKRrRqYweEI9usRzkoU0kFymsDFeQLBIo4sG145EzE77yQFjrcTjVTxbEm8Y87YuoQX2L5NUiCSducSP1l8DlAUPQqRrlWLPS3RPuWgRUpkr1KN68KV8PFyKabKaX3iH5nRX9XIljjzopnfjPtP1-tnQ8Mf2L1IvLub-R1Ur-lSGUZaBchK-btxnyY3Aicdl-ZSp7OQE5ekSAE98bQOrwu7FgiGpM9zK5JuXBfI7f0X5s962pXmsRirpIQwCddGlDUDOW72em1nLEgP1aRXIBAtCd1qIbjfkngpttQEyGnpvrlouhZ4XRlh3ru9OjOQxKKJs0QwSuNt0qi5RdntZdrKMWYj_RRxwAU_o1_nX-Hu49HkXLUUdxmeYB-CUY_MLNR2nRKMtLnsuvmfb0PqQ2S7pcPUZndqHVi-_NoamDLwY5cSCqBsjHVab_Q_w'></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>這副會贏嗎</title>
+  <link rel="icon" type="image/jpeg" href="icon.jpg?v=4">
+  <link rel="apple-touch-icon" href="icon.jpg?v=4">
+  <meta name="apple-mobile-web-app-title" content="這副會贏嗎" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    body {
+      background-color: #fdf2f8;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .sheet-enter {
+      transform: translateY(100%);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .sheet-open { transform: translateY(0); }
+  </style>
+</head>
+<body class="text-pink-950 flex justify-center min-h-screen">
+
+  <div class="w-full max-w-md bg-pink-100 min-h-screen flex flex-col relative shadow-2xl border-x border-pink-200">
+
+    <!-- ==================== 頁面 1：卡表瀏覽主頁 ==================== -->
+    <div id="catalogView" class="flex flex-col min-h-screen">
+      <!-- 頂部標題列 -->
+      <header class="sticky top-0 z-20 bg-pink-200/95 backdrop-blur border-b border-pink-300 px-3 py-3 flex items-center justify-between gap-2">
+        <div>
+          <h1 class="text-lg font-extrabold text-pink-950 leading-tight">
+            這副會贏嗎
+          </h1>
+          <p class="text-xs text-pink-700 leading-tight mt-0.5">
+            made by Beautiful Girl
+          </p>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <button onclick="openAuthSheet()" id="authBtn" class="text-xs px-3 py-1.5 rounded-full bg-white text-pink-700 border border-pink-300 font-bold shadow-sm active:scale-95 truncate max-w-[104px]">
+            登入
+          </button>
+          <span id="resultCount" class="text-xs text-pink-800 font-medium hidden sm:inline">載入中...</span>
+          <button onclick="openFilterSheet()" class="text-xs px-3 py-1.5 rounded-full bg-pink-500 text-white font-bold shadow-sm active:scale-95 flex items-center gap-1 shrink-0">
+            <span>篩選</span>
+            <span id="filterBadge" class="hidden bg-white text-pink-600 rounded-full px-1.5 text-xs leading-tight">0</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- 已套用的篩選標籤列 -->
+      <div id="activeFiltersBar" class="hidden px-3 pt-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+
+      <!-- 搜尋結果提示橫幅 -->
+      <div id="searchBanner" class="hidden mx-3 mt-2.5 p-3 rounded-xl bg-rose-200/80 border border-pink-400 flex items-start justify-between gap-2">
+        <div class="text-sm leading-relaxed">
+          <div class="text-pink-900 font-bold mb-0.5">🔍 搜尋結果</div>
+          <div id="searchReasonText" class="text-pink-800 text-xs"></div>
+        </div>
+        <button onclick="clearSearchQuery()" class="text-xs px-3 py-1.5 rounded-lg bg-pink-500 text-white font-bold shrink-0 active:scale-95">
+          清除
+        </button>
+      </div>
+
+      <!-- 主內容區：卡片網格 -->
+      <main class="flex-1 px-3 pt-3 pb-28 overflow-y-auto">
+        <div id="cardGrid" class="grid grid-cols-3 gap-2"></div>
+        <div id="emptyState" class="hidden text-center py-16 px-4 text-pink-700 text-sm leading-relaxed">
+          讀取 cards.json 中...
+        </div>
+        <div id="loadMoreWrap" class="hidden mt-5 text-center">
+          <button onclick="showMore()" class="px-6 py-3 rounded-full bg-pink-500 text-white text-sm font-bold shadow active:scale-95">
+            顯示更多卡片
+          </button>
+        </div>
+      </main>
+
+      <!-- 底部固定導覽列 -->
+      <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-pink-50/95 backdrop-blur-lg border-t border-pink-300">
+        <nav class="px-2 py-2.5 flex items-center justify-between gap-1">
+          <button onclick="setCategory('全部')" data-cat="全部" class="cat-btn flex-1 py-2 text-sm font-bold text-pink-600 active:scale-95 transition">全部</button>
+          <button onclick="setCategory('寶可夢')" data-cat="寶可夢" class="cat-btn flex-1 py-2 text-sm font-medium text-pink-400 active:scale-95 transition">寶可夢</button>
+          <button onclick="setCategory('訓練家')" data-cat="訓練家" class="cat-btn flex-1 py-2 text-sm font-medium text-pink-400 active:scale-95 transition">訓練家</button>
+          <button onclick="setCategory('能量')" data-cat="能量" class="cat-btn flex-1 py-2 text-sm font-medium text-pink-400 active:scale-95 transition">能量</button>
+
+          <button onclick="openSearchSheet()" class="mx-0.5 px-3 py-2 rounded-full bg-pink-200 text-pink-900 text-sm font-bold shadow-sm active:scale-95 transition flex items-center gap-1 shrink-0">
+            <span>🔍</span>
+          </button>
+
+          <button onclick="showDeckPage()" class="px-3.5 py-2 rounded-full bg-gradient-to-r from-pink-500 to-rose-400 text-white text-xs font-bold shadow-lg shadow-pink-400/40 active:scale-95 transition flex items-center gap-1 shrink-0">
+            <span>組牌區</span>
+            <span id="deckTotalBadge" class="bg-white/25 px-1.5 rounded-full text-xs">0</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <!-- ==================== 頁面 2：專屬組牌區頁面 ==================== -->
+    <div id="deckPage" class="hidden flex-col min-h-screen bg-pink-50">
+      <!-- 專屬頂部列 -->
+      <header class="sticky top-0 z-20 bg-pink-200/95 backdrop-blur border-b border-pink-300 px-3 py-3 flex items-center justify-between gap-2">
+        <button onclick="showCatalogPage()" class="px-3 py-2 rounded-full bg-white/90 text-pink-900 text-xs font-bold shadow-sm active:scale-95 shrink-0">
+          ← 返回卡表
+        </button>
+        <h1 class="text-base font-extrabold text-pink-950 truncate">我的組牌區</h1>
+        <button onclick="createNewDeck()" class="px-3 py-2 rounded-full bg-pink-500 text-white text-xs font-bold shadow-sm active:scale-95 shrink-0">
+          ＋ 新牌組
+        </button>
+      </header>
+
+      <main class="flex-1 px-3 pt-3 pb-10 space-y-3 overflow-y-auto">
+        <!-- 牌組縮圖預覽區（置頂） -->
+        <div id="deckPreviewWrap" class="hidden bg-white border border-pink-200 rounded-2xl p-2.5 shadow-sm">
+          <div class="flex items-center justify-between mb-1.5 px-1">
+            <span class="text-xs font-extrabold text-pink-900">牌組預覽</span>
+            <span id="deckPreviewCount" class="text-xs font-bold text-pink-500">0 張</span>
+          </div>
+          <div id="deckPreviewGrid" class="grid grid-cols-10 gap-[2px] rounded-lg overflow-hidden bg-pink-50 p-[2px]"></div>
+        </div>
+
+        <!-- 牌組切換與管理（最近 10 副 + 查看全部） -->
+        <div class="flex items-center gap-1.5">
+          <select id="deckSelect" onchange="switchDeck(this.value)" class="flex-1 bg-white border border-pink-300 rounded-xl px-3 py-2.5 text-base font-bold text-pink-950 focus:outline-none focus:border-pink-500 min-w-0"></select>
+          <button onclick="duplicateCurrentDeck()" class="px-2.5 py-2.5 rounded-xl bg-pink-200 text-pink-900 text-xs font-bold active:scale-95 shrink-0" title="複製整副牌組">📑 複製</button>
+          <button onclick="clearCurrentDeck()" class="px-2.5 py-2.5 rounded-xl bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold active:scale-95 shrink-0" title="清空目前牌組">🗑️ 清空</button>
+          <button onclick="renameOrDeleteDeck()" class="px-2.5 py-2.5 rounded-xl bg-pink-200 text-pink-900 text-xs font-bold active:scale-95 shrink-0">✏️ 改名</button>
+        </div>
+
+        <!-- 張數統計與標準環境檢查卡片 -->
+        <div class="bg-white border border-pink-200 rounded-2xl p-3.5 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-sm font-bold text-pink-900">目前牌組張數</span>
+            <span id="deckCountText" class="text-lg font-extrabold text-pink-600">0 / 60 張</span>
+          </div>
+          <div class="w-full h-2.5 bg-pink-100 rounded-full overflow-hidden mb-2.5">
+            <div id="deckProgressBar" class="h-full bg-gradient-to-r from-pink-400 to-rose-500 transition-all" style="width: 0%"></div>
+          </div>
+          <div class="flex items-center justify-between text-xs text-pink-800 font-bold">
+            <span id="deckStatPokemon">寶可夢：0</span>
+            <span id="deckStatTrainer">訓練家：0</span>
+            <span id="deckStatEnergy">能量：0</span>
+          </div>
+          <div id="deckLegalBadge" class="mt-2.5 pt-2 border-t border-pink-100 text-xs font-bold"></div>
+        </div>
+
+        <!-- 功能按鈕列（2x3 排版） -->
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="exportDeckImage()" class="py-3 rounded-xl bg-gradient-to-r from-pink-500 to-rose-500 text-white text-sm font-bold shadow active:scale-95">🖼️ 匯出長圖</button>
+          <button onclick="drawOpeningHand()" class="py-3 rounded-xl bg-rose-500 text-white text-sm font-bold shadow active:scale-95">🎲 試抽起手</button>
+          <button onclick="copyDeckText()" class="py-3 rounded-xl bg-pink-500 text-white text-sm font-bold shadow active:scale-95">📋 複製清單</button>
+          <button onclick="copyShareLink()" class="py-3 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-500 text-white text-sm font-bold shadow active:scale-95">🔗 分享連結</button>
+          <button onclick="importOfficialDeckCode()" class="py-3 rounded-xl bg-amber-400 text-pink-950 text-sm font-bold shadow active:scale-95">📥 代碼匯入</button>
+          <button onclick="openTextImportSheet()" class="py-3 rounded-xl bg-white border border-pink-300 text-pink-900 text-sm font-bold shadow-sm active:scale-95">📝 貼上文字匯入</button>
+        </div>
+
+        <!-- 試抽起手顯示區 -->
+        <div id="handSimulator" class="hidden bg-rose-100/70 border border-pink-300 rounded-2xl p-3">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-sm font-bold text-pink-950">試抽起手結果</span>
+            <div class="flex gap-1.5">
+              <button onclick="drawOpeningHand()" class="text-xs px-2.5 py-1.5 rounded-lg bg-rose-500 text-white font-bold active:scale-95">重抽 7 張</button>
+              <button onclick="drawOneMore()" class="text-xs px-2.5 py-1.5 rounded-lg bg-pink-500 text-white font-bold active:scale-95">再抽 1 張</button>
+              <button onclick="closeHandSimulator()" class="text-xs px-2.5 py-1.5 rounded-lg bg-pink-200 text-pink-800 font-bold active:scale-95">關閉</button>
+            </div>
+          </div>
+          <div id="handStatus" class="text-xs font-bold mb-2"></div>
+          <div id="handCards" class="grid grid-cols-4 gap-1.5"></div>
+        </div>
+
+        <!-- 牌組清單（分類顯示） -->
+        <div id="deckList" class="space-y-3"></div>
+      </main>
+    </div>
+
+    <!-- ==================== 頁面 3：全部牌組列表頁面 ==================== -->
+    <div id="allDecksPage" class="hidden flex-col min-h-screen bg-pink-50">
+      <header class="sticky top-0 z-20 bg-pink-200/95 backdrop-blur border-b border-pink-300 px-3 py-3 flex items-center justify-between gap-1.5">
+        <button onclick="backToDeckPageFromAll()" class="px-2.5 py-2 rounded-full bg-white/90 text-pink-900 text-xs font-bold shadow-sm active:scale-95 shrink-0">
+          ← 返回
+        </button>
+        <h1 class="text-base font-extrabold text-pink-950 truncate">全部牌組</h1>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button onclick="createNewDeck()" id="addDeckInAllBtn" class="px-2.5 py-2 rounded-full bg-pink-500 text-white text-xs font-bold shadow-sm active:scale-95">
+            ＋ 新牌組
+          </button>
+          <button onclick="toggleManageAllDecks()" id="manageAllDecksBtn" class="px-2.5 py-2 rounded-full bg-white/90 text-pink-900 text-xs font-bold shadow-sm active:scale-95">
+            ⚙️ 管理
+          </button>
+        </div>
+      </header>
+      <main class="flex-1 px-3 pt-3 pb-10 space-y-3 overflow-y-auto">
+        <!-- 管理模式專屬：批量刪除操作列 -->
+        <div id="manageAllDecksBar" class="hidden bg-rose-100/90 border border-rose-300 rounded-xl px-3 py-2.5 flex items-center justify-between gap-2">
+          <button onclick="toggleSelectAllDecks()" id="selectAllDecksBtn" class="text-xs font-bold text-pink-950 underline active:scale-95">
+            全選
+          </button>
+          <button onclick="deleteSelectedDecks()" id="batchDeleteDecksBtn" class="px-3.5 py-2 rounded-lg bg-rose-500 text-white text-xs font-bold shadow active:scale-95 disabled:opacity-40" disabled>
+            🗑️ 刪除已選 (0)
+          </button>
+        </div>
+        <input id="allDecksSearch" type="text" oninput="renderAllDecksPage()" placeholder="搜尋牌組名稱..."
+          class="w-full bg-white border border-pink-300 rounded-xl px-3.5 py-2.5 text-base text-pink-950 focus:outline-none focus:border-pink-500" />
+        <div id="allDecksList" class="space-y-2.5"></div>
+      </main>
+    </div>
+
+    <!-- 吐司提示 -->
+    <div id="toast" class="fixed top-16 left-1/2 -translate-x-1/2 z-[70] hidden px-4 py-2.5 rounded-full bg-pink-950/90 text-white text-sm font-bold shadow-lg whitespace-nowrap"></div>
+
+    <!-- ==================== 帳號登入/註冊/改名設定 Bottom Sheet ==================== -->
+    <div id="authOverlay" onclick="closeAuthSheet()" class="fixed inset-0 bg-pink-950/40 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="authSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeAuthSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div id="authSheetBody" class="px-4 pb-6 pt-2 space-y-3"></div>
+    </div>
+
+    <!-- ==================== 好友列表與看牌組 Bottom Sheet ==================== -->
+    <div id="friendsOverlay" onclick="closeFriendsSheet()" class="fixed inset-0 bg-pink-950/40 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="friendsSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 max-h-[84vh] flex flex-col sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeFriendsSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div class="px-4 pb-6 pt-2 overflow-y-auto space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold text-pink-950">👥 好友</h2>
+          <span class="text-xs text-pink-600 font-bold">輸入好友 Email 申請</span>
+        </div>
+        <div class="flex gap-1.5">
+          <input id="friendEmailInput" type="email" placeholder="輸入朋友的註冊 Email..." class="flex-1 bg-white border border-pink-300 rounded-xl px-3.5 py-2.5 text-base focus:outline-none focus:border-pink-500" />
+          <button onclick="addFriendByEmail()" class="px-4 py-2.5 rounded-xl bg-pink-500 text-white text-sm font-bold active:scale-95 shrink-0">加入</button>
+        </div>
+        <div id="friendsList" class="space-y-3 text-sm text-pink-700"></div>
+      </div>
+    </div>
+
+    <!-- ==================== 進階篩選 Bottom Sheet ==================== -->
+    <div id="filterOverlay" onclick="closeFilterSheet()" class="fixed inset-0 bg-pink-950/40 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="filterSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 max-h-[82vh] flex flex-col sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeFilterSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div class="px-4 pb-6 pt-2 overflow-y-auto space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold text-pink-950">篩選條件</h2>
+          <button onclick="resetAllFilters()" class="text-xs text-pink-600 font-bold underline">重設全部</button>
+        </div>
+        <div>
+          <div class="text-sm font-bold text-pink-900 mb-2">賽制標記</div>
+          <div class="flex flex-wrap gap-2" id="markChips"></div>
+        </div>
+        <div>
+          <div class="text-sm font-bold text-pink-900 mb-2">進化階段</div>
+          <div class="flex flex-wrap gap-2" id="stageChips"></div>
+        </div>
+        <div>
+          <div class="text-sm font-bold text-pink-900 mb-2">寶可夢屬性</div>
+          <div class="flex flex-wrap gap-2" id="typeChips"></div>
+        </div>
+        <button onclick="closeFilterSheet()" class="w-full py-3.5 rounded-xl bg-pink-500 text-white text-base font-bold shadow active:scale-95">
+          套用篩選
+        </button>
+      </div>
+    </div>
+
+    <!-- ==================== 卡片詳情 Bottom Sheet ==================== -->
+    <div id="detailOverlay" onclick="closeDetailSheet()" class="fixed inset-0 bg-pink-950/40 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="detailSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 max-h-[85vh] flex flex-col sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeDetailSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div id="detailContent" class="px-4 pb-8 pt-2 overflow-y-auto"></div>
+    </div>
+
+    <!-- ==================== 關鍵字搜尋 Bottom Sheet ==================== -->
+    <div id="searchOverlay" onclick="closeSearchSheet()" class="fixed inset-0 bg-pink-950/40 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="searchSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeSearchSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div class="px-4 pb-6 pt-2">
+        <h2 class="text-lg font-bold text-pink-950 flex items-center gap-1.5 mb-3">
+          <span>🔍</span><span>關鍵字搜尋</span>
+        </h2>
+        <div class="flex flex-wrap gap-2 mb-3">
+          <button onclick="runSearch('皮卡丘')" class="text-xs px-3 py-1.5 rounded-full bg-pink-200 text-pink-900 border border-pink-300 font-bold active:scale-95">皮卡丘</button>
+          <button onclick="runSearch('多龍')" class="text-xs px-3 py-1.5 rounded-full bg-pink-200 text-pink-900 border border-pink-300 font-bold active:scale-95">多龍</button>
+          <button onclick="runSearch('鬥能量')" class="text-xs px-3 py-1.5 rounded-full bg-pink-200 text-pink-900 border border-pink-300 font-bold active:scale-95">鬥能量</button>
+          <button onclick="runSearch('奇樹')" class="text-xs px-3 py-1.5 rounded-full bg-pink-200 text-pink-900 border border-pink-300 font-bold active:scale-95">奇樹</button>
+          <button onclick="runSearch('ex')" class="text-xs px-3 py-1.5 rounded-full bg-pink-200 text-pink-900 border border-pink-300 font-bold active:scale-95">所有 ex</button>
+        </div>
+        <div class="flex gap-2">
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="輸入想找的卡名或效果關鍵字..."
+            class="flex-1 bg-white border border-pink-300 rounded-xl px-3.5 py-2.5 text-base text-pink-950 placeholder-pink-400 focus:outline-none focus:border-pink-500"
+            oninput="state.query = this.value; applyFilters();"
+            onkeydown="if(event.key==='Enter') submitSearchInput()"
+          />
+          <button onclick="submitSearchInput()" class="px-4 py-2.5 rounded-xl bg-pink-500 text-white text-sm font-bold active:scale-95 shrink-0">
+            搜尋
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 文字匯入 Bottom Sheet ==================== -->
+    <div id="textImportOverlay" onclick="closeTextImportSheet()" class="fixed inset-0 bg-pink-950/40 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="textImportSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeTextImportSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div class="px-4 pb-6 pt-2 space-y-2.5">
+        <h2 class="text-lg font-bold text-pink-950">📝 文字匯入（中文）</h2>
+        <textarea id="textImportInput" rows="7" placeholder="例如：&#10;4 大食花&#10;基本鬥能量 3張"
+          class="w-full bg-white border border-pink-300 rounded-xl p-3 text-base text-pink-950 focus:outline-none focus:border-pink-500"></textarea>
+        <button onclick="submitTextImport()" class="w-full py-3.5 rounded-xl bg-pink-500 text-white text-base font-bold shadow active:scale-95">
+          匯入到目前牌組
+        </button>
+      </div>
+    </div>
+
+    <!-- ==================== 匯出長圖模式選擇 Bottom Sheet ==================== -->
+    <div id="exportImgOverlay" onclick="closeExportImgSheet()" class="fixed inset-0 bg-pink-950/40 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="exportImgSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeExportImgSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div class="px-4 pb-6 pt-2 space-y-2.5">
+        <h2 class="text-lg font-bold text-pink-950">🖼️ 選擇匯出長圖樣式</h2>
+        <button onclick="runExportDeckImage('full')" class="w-full py-3.5 rounded-xl bg-pink-500 text-white text-base font-bold shadow active:scale-95 text-left px-4">
+          <div>📑 展開版</div>
+          <div class="text-xs font-normal opacity-90">60張全部攤開</div>
+        </button>
+        <button onclick="runExportDeckImage('compact')" class="w-full py-3.5 rounded-xl bg-white border border-pink-300 text-pink-950 text-base font-bold shadow-sm active:scale-95 text-left px-4">
+          <div>🧩 壓縮版</div>
+          <div class="text-xs font-normal text-pink-700">同名卡只顯示一張圖</div>
+        </button>
+      </div>
+    </div>
+
+    <!-- ==================== 長圖預覽（支援手機長按儲存 + 下載按鈕） ==================== -->
+    <div id="previewImgOverlay" onclick="closePreviewImgSheet()" class="fixed inset-0 bg-pink-950/60 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="previewImgSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 max-h-[90vh] flex flex-col sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closePreviewImgSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div class="px-4 pb-6 pt-2 flex flex-col gap-3 overflow-y-auto">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold text-pink-950">🖼️ 牌組長圖預覽</h2>
+          <span class="text-xs font-bold text-pink-600">手機長按圖片即可儲存</span>
+        </div>
+        <div class="bg-white border border-pink-200 rounded-xl p-1.5 shadow-inner overflow-auto">
+          <img id="previewImgTag" src="" alt="牌組長圖" class="w-full h-auto block rounded-lg" />
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="downloadPreviewImage()" id="previewActionBtn" class="py-3 rounded-xl bg-pink-500 text-white text-sm font-bold shadow active:scale-95">
+            📤 儲存 / 分享
+          </button>
+          <button onclick="closePreviewImgSheet()" class="py-3 rounded-xl bg-pink-200 text-pink-950 text-sm font-bold active:scale-95">
+            關閉
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 分享牌組預覽 Bottom Sheet ==================== -->
+    <div id="shareOverlay" onclick="closeShareSheet()" class="fixed inset-0 bg-pink-950/40 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="shareSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 max-h-[85vh] flex flex-col sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeShareSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div id="shareSheetBody" class="px-4 pb-6 pt-2 overflow-y-auto space-y-3"></div>
+    </div>
+
+    <!-- ==================== 選擇牌組封面 Bottom Sheet ==================== -->
+    <div id="coverOverlay" onclick="closeCoverSheet()" class="fixed inset-0 bg-pink-950/40 z-40 hidden opacity-0 transition-opacity"></div>
+    <div id="coverSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-50 bg-pink-50 rounded-t-3xl border-t border-pink-300 max-h-[80vh] flex flex-col sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeCoverSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div class="px-4 pb-6 pt-2 overflow-y-auto space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold text-pink-950">🖼️ 選擇牌組封面</h2>
+          <span class="text-xs text-pink-600 font-bold">點一下卡片即套用</span>
+        </div>
+        <div id="coverCardGrid" class="grid grid-cols-4 gap-2"></div>
+      </div>
+    </div>
+
+    <!-- ==================== 批量刪除確認 Bottom Sheet ==================== -->
+    <div id="confirmDeleteOverlay" onclick="closeConfirmDeleteSheet()" class="fixed inset-0 bg-pink-950/50 z-[55] hidden opacity-0 transition-opacity"></div>
+    <div id="confirmDeleteSheet" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-[60] bg-pink-50 rounded-t-3xl border-t border-pink-300 sheet-enter hidden shadow-2xl">
+      <div class="pt-3 pb-1 flex justify-center" onclick="closeConfirmDeleteSheet()">
+        <div class="w-10 h-1 rounded-full bg-pink-300"></div>
+      </div>
+      <div class="px-5 pb-7 pt-2 space-y-4">
+        <div class="text-center space-y-1.5">
+          <div class="text-3xl">🗑️</div>
+          <h2 id="confirmDeleteTitle" class="text-lg font-extrabold text-pink-950">確定要刪除嗎？</h2>
+          <p id="confirmDeleteDesc" class="text-xs text-pink-700 leading-relaxed"></p>
+        </div>
+        <div id="confirmDeleteList" class="max-h-36 overflow-y-auto bg-white border border-pink-200 rounded-xl p-2.5 space-y-1 text-sm font-bold text-pink-900"></div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <button onclick="closeConfirmDeleteSheet()" class="py-3 rounded-xl bg-pink-200 text-pink-950 text-sm font-bold active:scale-95">
+            取消
+          </button>
+          <button onclick="executeDeleteSelectedDecks()" class="py-3 rounded-xl bg-rose-500 text-white text-sm font-bold shadow active:scale-95">
+            確認刪除
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Firebase SDK (compat 版) -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+  <script>
+    // ===== Firebase 初始化 =====
+    const firebaseConfig = {
+      apiKey: "AIzaSyDwi95NomMDp8FE99ziWJxvopxaCHJQs9U",
+      authDomain: "ptcg-deck-2026.firebaseapp.com",
+      projectId: "ptcg-deck-2026",
+      storageBucket: "ptcg-deck-2026.firebasestorage.app",
+      messagingSenderId: "877884922758",
+      appId: "1:877884922758:web:b36297e5b37a79a082ea07",
+      measurementId: "G-C8TWRF7GTT"
+    };
+    firebase.initializeApp(firebaseConfig);
+    const auth = firebase.auth();
+    const db = firebase.firestore();
+
+    let CURRENT_USER = null;
+    let CURRENT_USER_NAME = "Guest";
+    let authMode = "login"; // login | register
+    let cloudSaveTimer = null;
+    let myFriends = [];
+
+    const PAGE_SIZE = 40;
+    const STORAGE_KEY = "ptcg_2026_decks_v1";
+    const STAGES_LIST = ["1階進化", "2階進化", "一階進化", "二階進化", "基礎", "VMAX", "VSTAR", "V-UNION", "復原"];
+    const MARKS = ["全部", "H", "I", "J"];
+    const STAGE_FILTERS = ["全部", "基礎", "1階進化", "2階進化"];
+    const TYPES = ["全部", "草", "火", "水", "雷", "超", "鬥", "惡", "鋼", "龍", "無色"];
+
+    let ALL_CARDS = [];
+    let filteredCards = [];
+    let displayCount = PAGE_SIZE;
+
+    let state = {
+      category: "全部",
+      mark: "全部",
+      stage: "全部",
+      type: "全部",
+      query: ""
+    };
+
+    let deckData = {
+      currentId: "deck_default",
+      decks: [{ id: "deck_default", name: "我的第一副牌組", cards: {}, lastOpened: Date.now() }]
+    };
+
+    let simLibrary = [];
+    let simHand = [];
+    let _lastExportDataUrl = "";
+    let _lastExportFileName = "deck.png";
+    let _editingCoverDeckId = null;
+    let isManagingAllDecks = false;
+    let selectedDeckIds = new Set();
+
+    // ===== 搜尋文字標準化（忽略括號與空白） =====
+    function normSearch(str) {
+      return (str || "").toLowerCase().replace(/[【】\[\]()（）\s]/g, "");
+    }
+    // ===== 登入狀態監聽 =====
+    auth.onAuthStateChanged(async (user) => {
+      CURRENT_USER = user;
+      const btn = document.getElementById("authBtn");
+      if (user) {
+        CURRENT_USER_NAME = user.displayName || user.email.split("@")[0];
+        btn.textContent = CURRENT_USER_NAME;
+        btn.className = "text-xs px-3 py-1.5 rounded-full bg-pink-600 text-white font-bold shadow-sm active:scale-95 truncate max-w-[104px]";
+        await loadCloudDecks(user.uid);
+      } else {
+        CURRENT_USER_NAME = "Guest";
+        btn.textContent = "登入";
+        btn.className = "text-xs px-3 py-1.5 rounded-full bg-white text-pink-700 border border-pink-300 font-bold shadow-sm active:scale-95 truncate max-w-[104px]";
+      }
+    });
+
+    async function loadCloudDecks(uid) {
+      try {
+        const doc = await db.collection("users").doc(uid).get();
+        if (doc.exists) {
+          const data = doc.data();
+          if (data.displayName) {
+            CURRENT_USER_NAME = data.displayName;
+            document.getElementById("authBtn").textContent = CURRENT_USER_NAME;
+          }
+          if (Array.isArray(data.friends)) {
+            myFriends = data.friends;
+          }
+          if (data.deckData && Array.isArray(data.deckData.decks) && data.deckData.decks.length > 0) {
+            deckData = data.deckData;
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(deckData));
+            updateDeckBadge();
+            if (!document.getElementById("catalogView").classList.contains("hidden")) renderCards();
+            if (!document.getElementById("deckPage").classList.contains("hidden")) renderDeckPage();
+            showToast(`歡迎回來，${CURRENT_USER_NAME}！已同步雲端牌組`);
+            return;
+          }
+        }
+        await saveCloudDecksNow();
+      } catch (e) {
+        console.error(e);
+        showToast("雲端同步讀取失敗，目前使用本機資料");
+      }
+    }
+
+    async function saveCloudDecksNow() {
+      if (!CURRENT_USER) return;
+      try {
+        await db.collection("users").doc(CURRENT_USER.uid).set({
+          displayName: CURRENT_USER_NAME,
+          email: CURRENT_USER.email.toLowerCase(),
+          deckData,
+          updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+        }, { merge: true });
+      } catch (e) {
+        console.error("雲端儲存失敗:", e);
+      }
+    }
+
+    function scheduleCloudSave() {
+      if (!CURRENT_USER) return;
+      clearTimeout(cloudSaveTimer);
+      cloudSaveTimer = setTimeout(saveCloudDecksNow, 600);
+    }
+
+    function openAuthSheet() {
+      renderAuthSheet();
+      openSheet("authOverlay", "authSheet");
+    }
+    function closeAuthSheet() {
+      closeSheet("authOverlay", "authSheet");
+    }
+
+    function switchAuthMode(mode) {
+      authMode = mode;
+      renderAuthSheet();
+    }
+
+    function renderAuthSheet() {
+      const body = document.getElementById("authSheetBody");
+      if (CURRENT_USER) {
+        body.innerHTML = `
+          <h2 class="text-lg font-bold text-pink-950">會員資料與設定</h2>
+          <div class="bg-white rounded-xl p-3.5 border border-pink-200 text-sm space-y-2.5">
+            <div><span class="text-pink-500 font-bold">帳號信箱：</span>${CURRENT_USER.email}</div>
+            <div>
+              <label class="text-pink-500 font-bold block mb-1 text-xs">顯示暱稱（會印在右上按鈕與長圖右下角）</label>
+              <div class="flex gap-1.5">
+                <input id="editDisplayName" type="text" value="${CURRENT_USER_NAME}" class="flex-1 bg-pink-50 border border-pink-300 rounded-lg px-3 py-2 text-base focus:outline-none focus:border-pink-500" />
+                <button onclick="saveNewDisplayName()" class="px-3.5 py-2 rounded-lg bg-pink-500 text-white font-bold text-sm active:scale-95 shrink-0">儲存</button>
+              </div>
+            </div>
+            <div class="text-xs text-emerald-600 font-bold">✅ 牌組已自動與雲端同步</div>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <button onclick="openFriendsSheet()" class="py-3 rounded-xl bg-pink-200 text-pink-950 text-sm font-bold shadow-sm active:scale-95">
+              👥 我的好友
+            </button>
+            <button onclick="logoutUser()" class="py-3 rounded-xl bg-rose-500 text-white text-sm font-bold shadow active:scale-95">
+              登出帳號
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      const isReg = authMode === "register";
+      body.innerHTML = `
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-bold text-pink-950">${isReg ? "註冊新帳號" : "登入帳號"}</h2>
+          <button onclick="switchAuthMode('${isReg ? "login" : "register"}')" class="text-xs text-pink-600 font-bold underline">
+            ${isReg ? "已有帳號？去登入" : "沒有帳號？去註冊"}
+          </button>
+        </div>
+        <p class="text-xs text-pink-700">登入後牌組會存在雲端，換手機或電腦也能同步！</p>
+        ${isReg ? `<input id="authName" type="text" placeholder="你的暱稱（會印在匯出長圖右下角）" class="w-full bg-white border border-pink-300 rounded-xl px-3.5 py-2.5 text-base focus:outline-none focus:border-pink-500" />` : ""}
+        <input id="authEmail" type="email" placeholder="電子郵件 Email" class="w-full bg-white border border-pink-300 rounded-xl px-3.5 py-2.5 text-base focus:outline-none focus:border-pink-500" />
+        <input id="authPassword" type="password" placeholder="密碼（至少 6 碼）" class="w-full bg-white border border-pink-300 rounded-xl px-3.5 py-2.5 text-base focus:outline-none focus:border-pink-500" />
+        <button onclick="submitAuthForm()" class="w-full py-3.5 rounded-xl bg-pink-500 text-white text-base font-bold shadow active:scale-95">
+          ${isReg ? "建立帳號並登入" : "登入"}
+        </button>
+      `;
+    }
+
+    async function saveNewDisplayName() {
+      const newName = (document.getElementById("editDisplayName")?.value || "").trim();
+      if (!newName) { showToast("暱稱不能是空的"); return; }
+      try {
+        await CURRENT_USER.updateProfile({ displayName: newName });
+        CURRENT_USER_NAME = newName;
+        document.getElementById("authBtn").textContent = newName;
+        await saveCloudDecksNow();
+        showToast("已更新暱稱！");
+      } catch (e) {
+        showToast("更新失敗，請稍後再試");
+      }
+    }
+
+    async function submitAuthForm() {
+      const email = (document.getElementById("authEmail")?.value || "").trim();
+      const password = (document.getElementById("authPassword")?.value || "").trim();
+      if (!email || !password) {
+        showToast("請輸入 Email 與密碼");
+        return;
+      }
+
+      try {
+        if (authMode === "register") {
+          const name = (document.getElementById("authName")?.value || "").trim() || email.split("@")[0];
+          const cred = await auth.createUserWithEmailAndPassword(email, password);
+          await cred.user.updateProfile({ displayName: name });
+          CURRENT_USER_NAME = name;
+          document.getElementById("authBtn").textContent = name;
+          await saveCloudDecksNow();
+          showToast(`註冊成功！歡迎 ${name}`);
+        } else {
+          await auth.signInWithEmailAndPassword(email, password);
+          showToast("登入成功！");
+        }
+        closeAuthSheet();
+      } catch (e) {
+        let msg = e.message;
+        if (e.code === "auth/invalid-credential" || e.code === "auth/wrong-password") msg = "帳號或密碼錯誤";
+        else if (e.code === "auth/email-already-in-use") msg = "這個 Email 已經註冊過了";
+        else if (e.code === "auth/weak-password") msg = "密碼至少需要 6 個字元";
+        showToast(msg);
+      }
+    }
+
+    async function logoutUser() {
+      await auth.signOut();
+      closeAuthSheet();
+      showToast("已登出");
+    }
+
+    // ===== 互相加好友功能（申請／已送出邀請／收回／同意／拒絕／刪除／看牌組） =====
+    function openFriendsSheet() {
+      closeAuthSheet();
+      openSheet("friendsOverlay", "friendsSheet");
+      renderFriendsList();
+    }
+    function closeFriendsSheet() { closeSheet("friendsOverlay", "friendsSheet"); }
+
+    async function addFriendByEmail() {
+      if (!CURRENT_USER) { showToast("請先登入喔！"); return; }
+      const email = (document.getElementById("friendEmailInput")?.value || "").trim().toLowerCase();
+      if (!email) return;
+      if (email === CURRENT_USER.email.toLowerCase()) { showToast("不能加自己當好友啦"); return; }
+
+      try {
+        const snap = await db.collection("users").where("email", "==", email).limit(1).get();
+        if (snap.empty) {
+          showToast("找不到這個 Email 的使用者");
+          return;
+        }
+        const friendDoc = snap.docs[0];
+        const friendData = friendDoc.data();
+        const friendUid = friendDoc.id;
+        const friendName = friendData.displayName || email.split("@")[0];
+
+        if (myFriends.some(f => f.uid === friendUid)) {
+          showToast("你們已經是好友囉！");
+          return;
+        }
+
+        const targetReqs = Array.isArray(friendData.friendRequests) ? friendData.friendRequests : [];
+        if (targetReqs.some(r => r.uid === CURRENT_USER.uid)) {
+          showToast("已經發送過申請了，等待對方同意中！");
+          return;
+        }
+
+        const myInfo = {
+          uid: CURRENT_USER.uid,
+          email: CURRENT_USER.email.toLowerCase(),
+          name: CURRENT_USER_NAME
+        };
+        const targetInfo = {
+          uid: friendUid,
+          email,
+          name: friendName
+        };
+
+        await db.collection("users").doc(friendUid).set({
+          friendRequests: firebase.firestore.FieldValue.arrayUnion(myInfo)
+        }, { merge: true });
+
+        await db.collection("users").doc(CURRENT_USER.uid).set({
+          sentRequests: firebase.firestore.FieldValue.arrayUnion(targetInfo)
+        }, { merge: true });
+
+        document.getElementById("friendEmailInput").value = "";
+        showToast(`已送出好友申請給「${friendName}」！`);
+        renderFriendsList();
+      } catch (e) {
+        console.error(e);
+        showToast("發送申請失敗，請確認 Firestore 規則已允許寫入");
+      }
+    }
+
+    async function renderFriendsList() {
+      const box = document.getElementById("friendsList");
+      if (!CURRENT_USER) {
+        box.innerHTML = `<div class="text-center py-6 text-sm">請先登入帳號才能使用好友功能</div>`;
+        return;
+      }
+
+      let myRequests = [];
+      let mySent = [];
+      try {
+        const me = await db.collection("users").doc(CURRENT_USER.uid).get();
+        const data = me.exists ? me.data() : {};
+        myFriends = Array.isArray(data.friends) ? data.friends : [];
+        myRequests = Array.isArray(data.friendRequests) ? data.friendRequests : [];
+        mySent = Array.isArray(data.sentRequests) ? data.sentRequests : [];
+      } catch (e) {}
+
+      let html = "";
+
+      // --- 1. 收到的好友申請列表 ---
+      if (myRequests.length > 0) {
+        const reqRows = myRequests.map(r => `
+          <div class="bg-rose-100/80 border border-pink-400 rounded-xl p-3 flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-sm font-bold text-pink-950 truncate">${r.name}</div>
+              <div class="text-xs text-pink-700 truncate">${r.email}</div>
+            </div>
+            <div class="flex gap-1.5 shrink-0">
+              <button onclick="acceptFriendRequest('${r.uid}', '${r.email}', '${r.name}')" class="px-3 py-1.5 rounded-lg bg-emerald-500 text-white text-xs font-bold active:scale-95">同意</button>
+              <button onclick="rejectFriendRequest('${r.uid}', '${r.email}', '${r.name}')" class="px-3 py-1.5 rounded-lg bg-pink-200 text-pink-900 text-xs font-bold active:scale-95">拒絕</button>
+            </div>
+          </div>
+        `).join("");
+
+        html += `
+          <div class="space-y-1.5">
+            <div class="text-xs font-extrabold text-rose-700">📩 好友申請列表（${myRequests.length}）</div>
+            ${reqRows}
+          </div>
+        `;
+      }
+
+      // --- 2. 已送出的好友邀請（尚未同意） ---
+      const pendingSent = mySent.filter(s => !myFriends.some(f => f.uid === s.uid));
+      if (pendingSent.length > 0) {
+        const sentRows = pendingSent.map(s => `
+          <div class="bg-amber-50 border border-amber-300 rounded-xl p-3 flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-sm font-bold text-pink-950 truncate">${s.name}</div>
+              <div class="text-xs text-amber-700 truncate">${s.email}</div>
+            </div>
+            <button onclick="cancelSentRequest('${s.uid}', '${s.email}', '${s.name}')" class="px-3 py-1.5 rounded-lg bg-amber-200 text-pink-950 text-xs font-bold active:scale-95 shrink-0">
+              收回
+            </button>
+          </div>
+        `).join("");
+
+        html += `
+          <div class="space-y-1.5">
+            <div class="text-xs font-extrabold text-amber-700">📤 已送出的邀請（${pendingSent.length}）</div>
+            ${sentRows}
+          </div>
+        `;
+      }
+
+      // --- 3. 已成為好友列表 ---
+      html += `<div class="space-y-1.5">`;
+      html += `<div class="text-xs font-extrabold text-pink-900">👥 我的好友（${myFriends.length}）</div>`;
+      if (myFriends.length === 0) {
+        html += `<div class="text-center py-6 bg-white/70 rounded-xl border border-dashed border-pink-300 text-sm">目前還沒有好友，輸入朋友的 Email 送出申請吧！</div>`;
+      } else {
+        html += myFriends.map(f => `
+          <div class="bg-white border border-pink-200 rounded-xl p-3 flex items-center justify-between gap-2 shadow-sm">
+            <div class="min-w-0">
+              <div class="text-sm font-bold text-pink-950 truncate">${f.name}</div>
+              <div class="text-xs text-pink-500 truncate">${f.email}</div>
+            </div>
+            <div class="flex gap-1.5 shrink-0">
+              <button onclick="viewFriendDecks('${f.uid}', '${f.name}')" class="px-3 py-2 rounded-lg bg-pink-500 text-white text-xs font-bold active:scale-95">
+                看牌組
+              </button>
+              <button onclick="removeFriend('${f.uid}', '${f.email}', '${f.name}')" class="px-2.5 py-2 rounded-lg bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold active:scale-95">
+                刪除
+              </button>
+            </div>
+          </div>
+        `).join("");
+      }
+      html += `</div>`;
+
+      box.innerHTML = html;
+    }
+
+    async function cancelSentRequest(uid, email, name) {
+      if (!CURRENT_USER) return;
+      const targetInfo = { uid, email, name };
+      const myInfo = {
+        uid: CURRENT_USER.uid,
+        email: CURRENT_USER.email.toLowerCase(),
+        name: CURRENT_USER_NAME
+      };
+      try {
+        await db.collection("users").doc(uid).set({
+          friendRequests: firebase.firestore.FieldValue.arrayRemove(myInfo)
+        }, { merge: true });
+        await db.collection("users").doc(CURRENT_USER.uid).set({
+          sentRequests: firebase.firestore.FieldValue.arrayRemove(targetInfo)
+        }, { merge: true });
+        showToast(`已收回給「${name}」的邀請`);
+        renderFriendsList();
+      } catch (e) {
+        console.error(e);
+        showToast("收回失敗，請確認 Firestore 規則");
+      }
+    }
+
+    async function acceptFriendRequest(uid, email, name) {
+      if (!CURRENT_USER) return;
+      const reqObj = { uid, email, name };
+      const myInfo = {
+        uid: CURRENT_USER.uid,
+        email: CURRENT_USER.email.toLowerCase(),
+        name: CURRENT_USER_NAME
+      };
+
+      try {
+        await db.collection("users").doc(CURRENT_USER.uid).set({
+          friendRequests: firebase.firestore.FieldValue.arrayRemove(reqObj),
+          friends: firebase.firestore.FieldValue.arrayUnion(reqObj)
+        }, { merge: true });
+
+        await db.collection("users").doc(uid).set({
+          sentRequests: firebase.firestore.FieldValue.arrayRemove(myInfo),
+          friends: firebase.firestore.FieldValue.arrayUnion(myInfo)
+        }, { merge: true });
+
+        showToast(`已同意「${name}」的好友申請！`);
+        renderFriendsList();
+      } catch (e) {
+        console.error(e);
+        showToast("同意失敗，請確認 Firestore 規則");
+      }
+    }
+
+    async function rejectFriendRequest(uid, email, name) {
+      if (!CURRENT_USER) return;
+      const reqObj = { uid, email, name };
+      const myInfo = {
+        uid: CURRENT_USER.uid,
+        email: CURRENT_USER.email.toLowerCase(),
+        name: CURRENT_USER_NAME
+      };
+      try {
+        await db.collection("users").doc(CURRENT_USER.uid).set({
+          friendRequests: firebase.firestore.FieldValue.arrayRemove(reqObj)
+        }, { merge: true });
+        await db.collection("users").doc(uid).set({
+          sentRequests: firebase.firestore.FieldValue.arrayRemove(myInfo)
+        }, { merge: true });
+        showToast(`已拒絕「${name}」的申請`);
+        renderFriendsList();
+      } catch (e) {
+        console.error(e);
+        showToast("操作失敗，請稍後再試");
+      }
+    }
+
+    async function removeFriend(uid, email, name) {
+      if (!CURRENT_USER) return;
+      if (!confirm(`確定要刪除好友「${name}」嗎？\n刪除後雙方將解除好友關係。`)) return;
+
+      const friendObj = { uid, email, name };
+      const myInfo = {
+        uid: CURRENT_USER.uid,
+        email: CURRENT_USER.email.toLowerCase(),
+        name: CURRENT_USER_NAME
+      };
+
+      try {
+        await db.collection("users").doc(CURRENT_USER.uid).set({
+          friends: firebase.firestore.FieldValue.arrayRemove(friendObj)
+        }, { merge: true });
+
+        await db.collection("users").doc(uid).set({
+          friends: firebase.firestore.FieldValue.arrayRemove(myInfo)
+        }, { merge: true });
+
+        showToast(`已刪除好友「${name}」`);
+        renderFriendsList();
+      } catch (e) {
+        console.error(e);
+        showToast("刪除失敗，請確認 Firestore 規則");
+      }
+    }
+
+    // 暫存目前查看的好友牌組資料，供展開預覽與一鍵匯入使用
+    let _currentFriendDecks = [];
+    let _currentFriendName = "";
+
+    async function viewFriendDecks(uid, friendName) {
+      try {
+        const doc = await db.collection("users").doc(uid).get();
+        if (!doc.exists || !doc.data().deckData) {
+          showToast("對方目前還沒有建立牌組");
+          return;
+        }
+        const fDecks = doc.data().deckData.decks || [];
+        _currentFriendDecks = fDecks;
+        _currentFriendName = friendName;
+
+        const box = document.getElementById("friendsList");
+        const decksHtml = fDecks.map((d, idx) => {
+          const cardsObj = d.cards || {};
+          const total = Object.values(cardsObj).reduce((a, b) => a + b, 0);
+
+          return `
+            <div class="bg-white border border-pink-200 rounded-xl p-2.5 space-y-2 shadow-sm">
+              <div class="flex items-center justify-between gap-2">
+                <div class="min-w-0 flex items-center gap-1.5">
+                  <span class="text-sm font-extrabold text-pink-950 truncate">${d.name}</span>
+                  <span class="text-xs font-bold text-pink-500 shrink-0">${total} 張</span>
+                </div>
+                ${total > 0 ? `
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <button id="friendPreviewBtn_${idx}" onclick="toggleFriendDeckPreview(${idx})" class="px-2.5 py-1 rounded-lg bg-pink-100 text-pink-900 text-xs font-bold active:scale-95">
+                      👁 預覽
+                    </button>
+                    <button onclick="importFriendDeck(${idx})" class="px-2.5 py-1 rounded-lg bg-pink-500 text-white text-xs font-bold shadow-sm active:scale-95">
+                      ＋ 匯入
+                    </button>
+                  </div>
+                ` : `<span class="text-xs text-pink-400 shrink-0">空牌組</span>`}
+              </div>
+              <div id="friendPreviewBox_${idx}" class="hidden"></div>
+            </div>
+          `;
+        }).join("");
+
+        box.innerHTML = `
+          <button onclick="renderFriendsList()" class="text-sm font-bold text-pink-600 underline mb-1">← 返回好友列表</button>
+          <div class="text-sm font-extrabold text-pink-950 mb-1">${friendName} 的牌組</div>
+          <div class="space-y-2">${decksHtml}</div>
+        `;
+      } catch (e) {
+        console.error(e);
+        showToast("讀取朋友牌組失敗");
+      }
+    }
+
+    function toggleFriendDeckPreview(idx) {
+      const box = document.getElementById(`friendPreviewBox_${idx}`);
+      const btn = document.getElementById(`friendPreviewBtn_${idx}`);
+      if (!box || !btn) return;
+
+      // 若已展開，點擊就收合
+      if (!box.classList.contains("hidden")) {
+        box.classList.add("hidden");
+        btn.textContent = "👁 預覽";
+        btn.className = "px-2.5 py-1 rounded-lg bg-pink-100 text-pink-900 text-xs font-bold active:scale-95";
+        return;
+      }
+
+      // 第一次展開時才產生縮圖（省流量又跑得快）
+      if (!box.innerHTML.trim()) {
+        const fDeck = _currentFriendDecks[idx];
+        const cardsObj = fDeck?.cards || {};
+        const groups = { "寶可夢": [], "訓練家": [], "能量": [] };
+        for (const [cid, count] of Object.entries(cardsObj)) {
+          const card = ALL_CARDS.find(x => x.id === cid);
+          if (!card) continue;
+          const { normStage, name } = parseCardName(card);
+          const cat = detectCategory(card, normStage, name);
+          const key = groups[cat] ? cat : "訓練家";
+          for (let i = 0; i < count; i++) {
+            groups[key].push({ cid, card, name });
+          }
+        }
+        const ordered = [...groups["寶可夢"], ...groups["訓練家"], ...groups["能量"]];
+        box.innerHTML = ordered.length > 0
+          ? `<div class="grid grid-cols-10 gap-[2px] rounded-lg overflow-hidden bg-pink-50 p-[2px] border border-pink-100">
+              ${ordered.map(it =>
+                `<img src="${it.card.image || ''}" title="${it.name}" loading="lazy" onclick="openDetailSheet('${it.cid}')" class="w-full aspect-[5/7] object-cover rounded-[2px] cursor-pointer active:scale-95 transition" />`
+              ).join("")}
+             </div>`
+          : `<div class="text-center py-4 text-xs text-pink-400">找不到卡片資料</div>`;
+      }
+
+      box.classList.remove("hidden");
+      btn.textContent = "收合";
+      btn.className = "px-2.5 py-1 rounded-lg bg-pink-200 text-pink-950 text-xs font-bold active:scale-95";
+    }
+
+    function importFriendDeck(idx) {
+      const fDeck = _currentFriendDecks[idx];
+      if (!fDeck) return;
+      const id = "deck_" + Date.now();
+      deckData.decks.push({
+        id,
+        name: `${fDeck.name} (${_currentFriendName})`,
+        cards: { ...(fDeck.cards || {}) },
+        coverCardId: fDeck.coverCardId || null,
+        lastOpened: Date.now()
+      });
+      deckData.currentId = id;
+      saveDeckData();
+      closeFriendsSheet();
+      showDeckPage();
+      showToast(`已匯入「${fDeck.name}」到你的牌組！`);
+    }
+
+    // ===== 頁面切換 =====
+    function showDeckPage() {
+      document.getElementById("catalogView").classList.add("hidden");
+      document.getElementById("allDecksPage").classList.add("hidden");
+      document.getElementById("allDecksPage").classList.remove("flex");
+      document.getElementById("deckPage").classList.remove("hidden");
+      document.getElementById("deckPage").classList.add("flex");
+      renderDeckPage();
+      window.scrollTo({ top: 0 });
+    }
+
+    function showCatalogPage() {
+      document.getElementById("deckPage").classList.add("hidden");
+      document.getElementById("deckPage").classList.remove("flex");
+      document.getElementById("allDecksPage").classList.add("hidden");
+      document.getElementById("allDecksPage").classList.remove("flex");
+      document.getElementById("catalogView").classList.remove("hidden");
+      renderCards();
+      window.scrollTo({ top: 0 });
+    }
+
+    function showAllDecksPage() {
+      document.getElementById("deckPage").classList.add("hidden");
+      document.getElementById("deckPage").classList.remove("flex");
+      document.getElementById("allDecksPage").classList.remove("hidden");
+      document.getElementById("allDecksPage").classList.add("flex");
+      document.getElementById("allDecksSearch").value = "";
+      renderAllDecksPage();
+      window.scrollTo({ top: 0 });
+    }
+
+    function backToDeckPageFromAll() {
+      isManagingAllDecks = false;
+      selectedDeckIds.clear();
+
+      const btn = document.getElementById("manageAllDecksBtn");
+      const addBtn = document.getElementById("addDeckInAllBtn");
+      const bar = document.getElementById("manageAllDecksBar");
+      if (btn) {
+        btn.textContent = "⚙️ 管理";
+        btn.className = "px-2.5 py-2 rounded-full bg-white/90 text-pink-900 text-xs font-bold shadow-sm active:scale-95";
+      }
+      if (addBtn) addBtn.classList.remove("hidden");
+      if (bar) bar.classList.add("hidden");
+
+      document.getElementById("allDecksPage").classList.add("hidden");
+      document.getElementById("allDecksPage").classList.remove("flex");
+      document.getElementById("deckPage").classList.remove("hidden");
+      document.getElementById("deckPage").classList.add("flex");
+      renderDeckPage();
+      window.scrollTo({ top: 0 });
+    }
+
+    // ===== 全部牌組管理模式與批量刪除 =====
+    function toggleManageAllDecks() {
+      isManagingAllDecks = !isManagingAllDecks;
+      selectedDeckIds.clear();
+
+      const btn = document.getElementById("manageAllDecksBtn");
+      const addBtn = document.getElementById("addDeckInAllBtn");
+      const bar = document.getElementById("manageAllDecksBar");
+
+      if (btn) {
+        btn.textContent = isManagingAllDecks ? "完成" : "⚙️ 管理";
+        btn.className = isManagingAllDecks
+          ? "px-2.5 py-2 rounded-full bg-pink-500 text-white text-xs font-bold shadow-sm active:scale-95"
+          : "px-2.5 py-2 rounded-full bg-white/90 text-pink-900 text-xs font-bold shadow-sm active:scale-95";
+      }
+      if (addBtn) addBtn.classList.toggle("hidden", isManagingAllDecks);
+      if (bar) bar.classList.toggle("hidden", !isManagingAllDecks);
+
+      updateManageAllDecksBar();
+      renderAllDecksPage();
+    }
+
+    function toggleSelectDeck(deckId) {
+      if (selectedDeckIds.has(deckId)) {
+        selectedDeckIds.delete(deckId);
+      } else {
+        selectedDeckIds.add(deckId);
+      }
+      updateManageAllDecksBar();
+      renderAllDecksPage();
+    }
+
+    function toggleSelectAllDecks() {
+      const q = (document.getElementById("allDecksSearch")?.value || "").trim().toLowerCase();
+      const filtered = q
+        ? deckData.decks.filter(d => d.name.toLowerCase().includes(q))
+        : deckData.decks;
+
+      const allSelected = filtered.length > 0 && filtered.every(d => selectedDeckIds.has(d.id));
+      if (allSelected) {
+        filtered.forEach(d => selectedDeckIds.delete(d.id));
+      } else {
+        filtered.forEach(d => selectedDeckIds.add(d.id));
+      }
+      updateManageAllDecksBar();
+      renderAllDecksPage();
+    }
+
+    function updateManageAllDecksBar() {
+      const count = selectedDeckIds.size;
+      const delBtn = document.getElementById("batchDeleteDecksBtn");
+      const selectAllBtn = document.getElementById("selectAllDecksBtn");
+      if (delBtn) {
+        delBtn.textContent = `🗑️ 刪除已選 (${count})`;
+        delBtn.disabled = count === 0;
+      }
+      if (selectAllBtn) {
+        const q = (document.getElementById("allDecksSearch")?.value || "").trim().toLowerCase();
+        const filtered = q
+          ? deckData.decks.filter(d => d.name.toLowerCase().includes(q))
+          : deckData.decks;
+        const allSelected = filtered.length > 0 && filtered.every(d => selectedDeckIds.has(d.id));
+        selectAllBtn.textContent = allSelected ? "取消全選" : "全選";
+      }
+    }
+
+    function deleteSelectedDecks() {
+      if (selectedDeckIds.size === 0) return;
+
+      const willDeleteAll = selectedDeckIds.size >= deckData.decks.length;
+      const targets = deckData.decks.filter(d => selectedDeckIds.has(d.id));
+
+      document.getElementById("confirmDeleteTitle").textContent =
+        willDeleteAll ? "確定要清空全部牌組嗎？" : `確定要刪除這 ${targets.length} 副牌組嗎？`;
+      document.getElementById("confirmDeleteDesc").textContent =
+        willDeleteAll
+          ? "刪除後無法復原，系統會自動為你保留一副空的「未命名牌組」。"
+          : "刪除後無法復原，請確認以下牌組名稱：";
+      document.getElementById("confirmDeleteList").innerHTML = targets
+        .map(d => `<div class="truncate">• ${d.name} <span class="text-xs text-pink-500">(${getDeckTotalCount(d)} 張)</span></div>`)
+        .join("");
+
+      const overlay = document.getElementById("confirmDeleteOverlay");
+      const sheet = document.getElementById("confirmDeleteSheet");
+      overlay.classList.remove("hidden");
+      sheet.classList.remove("hidden");
+      requestAnimationFrame(() => {
+        overlay.classList.remove("opacity-0");
+        sheet.classList.remove("sheet-enter");
+      });
+    }
+
+    function closeConfirmDeleteSheet() {
+      const overlay = document.getElementById("confirmDeleteOverlay");
+      const sheet = document.getElementById("confirmDeleteSheet");
+      overlay.classList.add("opacity-0");
+      sheet.classList.add("sheet-enter");
+      setTimeout(() => {
+        overlay.classList.add("hidden");
+        sheet.classList.add("hidden");
+      }, 220);
+    }
+
+    function executeDeleteSelectedDecks() {
+      closeConfirmDeleteSheet();
+      const deletedCount = selectedDeckIds.size;
+
+      deckData.decks = deckData.decks.filter(d => !selectedDeckIds.has(d.id));
+      selectedDeckIds.clear();
+
+      if (deckData.decks.length === 0) {
+        const fresh = { id: "deck_" + Date.now(), name: "未命名牌組", cards: {}, lastOpened: Date.now() };
+        deckData.decks.push(fresh);
+        deckData.currentId = fresh.id;
+      } else if (!deckData.decks.some(d => d.id === deckData.currentId)) {
+        deckData.currentId = deckData.decks[0].id;
+      }
+
+      saveDeckData();
+      updateManageAllDecksBar();
+      renderAllDecksPage();
+      showToast(`已刪除 ${deletedCount} 副牌組`);
+    }
+
+    // ===== 全部牌組列表 & 自訂封面 =====
+    function renderAllDecksPage() {
+      const q = (document.getElementById("allDecksSearch")?.value || "").trim().toLowerCase();
+      const sorted = [...deckData.decks].sort((a, b) => (b.lastOpened || 0) - (a.lastOpened || 0));
+      const filtered = q ? sorted.filter(d => d.name.toLowerCase().includes(q)) : sorted;
+      const box = document.getElementById("allDecksList");
+
+      if (isManagingAllDecks) updateManageAllDecksBar();
+
+      if (filtered.length === 0) {
+        box.innerHTML = `<div class="text-center py-10 text-sm text-pink-600">找不到符合的牌組</div>`;
+        return;
+      }
+
+      box.innerHTML = filtered.map(d => {
+        const total = getDeckTotalCount(d);
+        const isCurrent = d.id === deckData.currentId;
+        const isSelected = selectedDeckIds.has(d.id);
+        const coverId = (d.coverCardId && d.cards?.[d.coverCardId])
+          ? d.coverCardId
+          : Object.keys(d.cards || {})[0];
+        const coverCard = coverId ? ALL_CARDS.find(c => c.id === coverId) : null;
+
+        const cardBorder = isManagingAllDecks
+          ? (isSelected ? "border-rose-500 ring-2 ring-rose-200 bg-rose-50/40" : "border-pink-200 bg-white")
+          : (isCurrent ? "border-pink-500 ring-2 ring-pink-200 bg-white" : "border-pink-200 bg-white");
+
+        return `
+          <div onclick="${isManagingAllDecks ? `toggleSelectDeck('${d.id}')` : `openDeckFromAll('${d.id}')`}" class="border ${cardBorder} rounded-2xl p-3 flex items-center gap-3 shadow-sm cursor-pointer active:scale-[0.98] transition">
+            ${isManagingAllDecks ? `
+              <div class="w-6 h-6 rounded-full border-2 flex items-center justify-center shrink-0 transition ${isSelected ? "bg-rose-500 border-rose-500 text-white" : "border-pink-300 bg-white"}">
+                ${isSelected ? `<span class="text-xs font-black">✓</span>` : ""}
+              </div>
+            ` : ""}
+            <div onclick="${isManagingAllDecks ? `toggleSelectDeck('${d.id}'); event.stopPropagation();` : `openCoverPicker('${d.id}', event)`}" title="${isManagingAllDecks ? "" : "點一下更換封面"}" class="relative shrink-0 active:scale-95 transition">
+              ${coverCard
+                ? `<img src="${coverCard.image || ""}" class="w-12 h-16 object-cover rounded-lg border border-pink-200 shadow-sm" />`
+                : `<div class="w-12 h-16 rounded-lg bg-pink-100 flex items-center justify-center text-pink-400 text-xs font-bold">空</div>`}
+              ${!isManagingAllDecks ? `<span class="absolute -bottom-1 -right-1 text-xs bg-pink-500 text-white rounded-full px-1.5 leading-tight shadow">換</span>` : ""}
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-1.5">
+                <span class="text-base font-extrabold text-pink-950 truncate">${d.name}</span>
+                ${isCurrent ? `<span class="text-xs px-2 py-0.5 rounded-full bg-pink-500 text-white font-bold shrink-0">目前</span>` : ""}
+              </div>
+              <div class="text-xs text-pink-600 font-bold mt-0.5">${total} / 60 張</div>
+            </div>
+            ${!isManagingAllDecks ? `<span class="text-pink-400 text-base font-bold shrink-0">›</span>` : ""}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function openCoverPicker(deckId, event) {
+      if (event) event.stopPropagation();
+      const deck = deckData.decks.find(d => d.id === deckId);
+      if (!deck) return;
+      const cardIds = Object.keys(deck.cards || {});
+      if (cardIds.length === 0) {
+        showToast("牌組還是空的，加卡片進去才能選封面喔！");
+        return;
+      }
+      _editingCoverDeckId = deckId;
+      const grid = document.getElementById("coverCardGrid");
+      grid.innerHTML = cardIds.map(cid => {
+        const c = ALL_CARDS.find(x => x.id === cid);
+        if (!c) return "";
+        const isSelected = deck.coverCardId === cid;
+        return `
+          <div onclick="selectDeckCover('${cid}')" class="relative cursor-pointer active:scale-95 transition">
+            <img src="${c.image || ""}" class="w-full aspect-[5/7] object-cover rounded-lg border-2 ${isSelected ? "border-pink-500 ring-2 ring-pink-300" : "border-pink-200"}" />
+            ${isSelected ? `<span class="absolute top-1 right-1 bg-pink-500 text-white text-xs font-bold px-1.5 py-0.5 rounded-full">目前</span>` : ""}
+          </div>
+        `;
+      }).join("");
+      openSheet("coverOverlay", "coverSheet");
+    }
+
+    function selectDeckCover(cardId) {
+      const deck = deckData.decks.find(d => d.id === _editingCoverDeckId);
+      if (!deck) return;
+      deck.coverCardId = cardId;
+      saveDeckData();
+      closeCoverSheet();
+      renderAllDecksPage();
+      showToast("已更換牌組封面！");
+    }
+
+    function closeCoverSheet() {
+      closeSheet("coverOverlay", "coverSheet");
+    }
+
+    function openDeckFromAll(deckId) {
+      deckData.currentId = deckId;
+      const d = getCurrentDeck();
+      if (d) d.lastOpened = Date.now();
+      saveDeckData();
+      backToDeckPageFromAll();
+    }
+
+    // ===== 牌組資料讀寫 =====
+    function loadDeckData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.decks) && parsed.decks.length > 0) {
+            deckData = parsed;
+          }
+        }
+      } catch (e) { console.error(e); }
+    }
+
+    function saveDeckData() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(deckData));
+      updateDeckBadge();
+      scheduleCloudSave();
+    }
+
+    function getCurrentDeck() {
+      return deckData.decks.find(d => d.id === deckData.currentId) || deckData.decks[0];
+    }
+
+    function getDeckTotalCount(deck) {
+      return Object.values(deck.cards || {}).reduce((sum, n) => sum + n, 0);
+    }
+
+    function isBasicEnergy(name) {
+      return name.startsWith("基本") && name.includes("能量");
+    }
+
+    function isAceSpec(card) {
+      if (!card) return false;
+      const text = `${card.name || ""} ${(card.effects || []).map(e => `${e.title || ""} ${e.text || ""}`).join(" ")}`.toUpperCase();
+      return text.includes("ACE SPEC") || text.includes("ACESPEC") || (card.rule || "").toUpperCase().includes("ACE SPEC");
+    }
+
+    function getAceSpecCount(deck) {
+      let sum = 0;
+      for (const [cid, count] of Object.entries(deck.cards || {})) {
+        const c = ALL_CARDS.find(x => x.id === cid);
+        if (c && isAceSpec(c)) sum += count;
+      }
+      return sum;
+    }
+
+    function getSameNameCount(deck, targetName) {
+      let sum = 0;
+      for (const [cid, count] of Object.entries(deck.cards)) {
+        const c = ALL_CARDS.find(x => x.id === cid);
+        if (c && parseCardName(c).name === targetName) sum += count;
+      }
+      return sum;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.add("hidden"), 2000);
+    }
+
+    function addCardToDeck(cardId, event) {
+      if (event) event.stopPropagation();
+      const card = ALL_CARDS.find(c => c.id === cardId);
+      if (!card) return;
+      const deck = getCurrentDeck();
+      const { name } = parseCardName(card);
+
+      if (isAceSpec(card) && getAceSpecCount(deck) >= 1) {
+        showToast("ACE SPEC 全牌組最多只能放 1 張！");
+        return;
+      }
+
+      if (!isBasicEnergy(name) && getSameNameCount(deck, name) >= 4) {
+        showToast(`同名卡「${name}」最多放 4 張`);
+        return;
+      }
+
+      deck.cards[cardId] = (deck.cards[cardId] || 0) + 1;
+      deck.lastOpened = Date.now();
+      saveDeckData();
+      if (!document.getElementById("catalogView").classList.contains("hidden")) renderCards();
+      if (!document.getElementById("deckPage").classList.contains("hidden")) renderDeckPage();
+      if (!document.getElementById("detailSheet").classList.contains("hidden")) openDetailSheet(cardId);
+    }
+
+    function removeCardFromDeck(cardId, event) {
+      if (event) event.stopPropagation();
+      const deck = getCurrentDeck();
+      if (!deck.cards[cardId]) return;
+      deck.cards[cardId] -= 1;
+      if (deck.cards[cardId] <= 0) delete deck.cards[cardId];
+      deck.lastOpened = Date.now();
+      saveDeckData();
+      if (!document.getElementById("catalogView").classList.contains("hidden")) renderCards();
+      if (!document.getElementById("deckPage").classList.contains("hidden")) renderDeckPage();
+      if (!document.getElementById("detailSheet").classList.contains("hidden")) openDetailSheet(cardId);
+    }
+
+    function updateDeckBadge() {
+      const total = getDeckTotalCount(getCurrentDeck());
+      document.getElementById("deckTotalBadge").textContent = total;
+    }
+
+    function switchDeck(deckId) {
+      if (deckId === "__ALL_DECKS__") {
+        document.getElementById("deckSelect").value = deckData.currentId;
+        showAllDecksPage();
+        return;
+      }
+      deckData.currentId = deckId;
+      const d = getCurrentDeck();
+      if (d) d.lastOpened = Date.now();
+      saveDeckData();
+      closeHandSimulator();
+      renderDeckPage();
+    }
+
+    function createNewDeck() {
+      const name = prompt("請輸入新牌組名稱：", `牌組 ${deckData.decks.length + 1}`);
+      if (!name || !name.trim()) return;
+      const id = "deck_" + Date.now();
+      deckData.decks.push({ id, name: name.trim(), cards: {}, lastOpened: Date.now() });
+      deckData.currentId = id;
+      saveDeckData();
+      closeHandSimulator();
+      if (!document.getElementById("allDecksPage").classList.contains("hidden")) {
+        backToDeckPageFromAll();
+      } else {
+        renderDeckPage();
+      }
+    }
+
+    function duplicateCurrentDeck() {
+      const deck = getCurrentDeck();
+      const id = "deck_" + Date.now();
+      deckData.decks.push({
+        id,
+        name: `${deck.name} (副本)`,
+        cards: { ...deck.cards },
+        coverCardId: deck.coverCardId || null,
+        lastOpened: Date.now()
+      });
+      deckData.currentId = id;
+      saveDeckData();
+      renderDeckPage();
+      showToast("已複製整副牌組！");
+    }
+
+    function clearCurrentDeck() {
+      const deck = getCurrentDeck();
+      if (getDeckTotalCount(deck) === 0) return;
+      if (!confirm(`確定要清空「${deck.name}」裡面的所有卡片嗎？`)) return;
+      deck.cards = {};
+      saveDeckData();
+      closeHandSimulator();
+      renderDeckPage();
+      showToast("已清空牌組");
+    }
+
+    function renameOrDeleteDeck() {
+      const deck = getCurrentDeck();
+      const action = prompt(`輸入新的名稱來重新命名「${deck.name}」，\n或輸入「DELETE」刪除此牌組：`, deck.name);
+      if (action === null) return;
+      if (action.trim().toUpperCase() === "DELETE") {
+        if (deckData.decks.length <= 1) {
+          showToast("至少需要保留一副牌組！");
+          return;
+        }
+        deckData.decks = deckData.decks.filter(d => d.id !== deck.id);
+        deckData.currentId = deckData.decks[0].id;
+        saveDeckData();
+        renderDeckPage();
+        showToast("已刪除牌組");
+      } else if (action.trim()) {
+        deck.name = action.trim();
+        saveDeckData();
+        renderDeckPage();
+      }
+    }
+
+    // ===== 匯出高畫質橫式長圖 =====
+    function exportDeckImage() {
+      const deck = getCurrentDeck();
+      if (getDeckTotalCount(deck) === 0) {
+        showToast("牌組還是空的，無法匯出喔！");
+        return;
+      }
+      openSheet("exportImgOverlay", "exportImgSheet");
+    }
+
+    function closeExportImgSheet() {
+      closeSheet("exportImgOverlay", "exportImgSheet");
+    }
+
+    function closePreviewImgSheet() {
+      closeSheet("previewImgOverlay", "previewImgSheet");
+    }
+
+    function isMobileDevice() {
+      return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    }
+
+    async function downloadPreviewImage() {
+      if (!_lastExportDataUrl) return;
+      if (isMobileDevice() && navigator.share) {
+        try {
+          const res = await fetch(_lastExportDataUrl);
+          const blob = await res.blob();
+          const file = new File([blob], _lastExportFileName, { type: "image/png" });
+          if (navigator.canShare && navigator.canShare({ files: [file] })) {
+            await navigator.share({
+              files: [file],
+              title: _lastExportFileName.replace(/\.png$/i, "")
+            });
+            return;
+          }
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+          console.error(err);
+        }
+      }
+      const link = document.createElement("a");
+      link.download = _lastExportFileName;
+      link.href = _lastExportDataUrl;
+      link.click();
+      showToast("已開始下載長圖檔案！");
+    }
+
+    async function runExportDeckImage(mode) {
+      closeExportImgSheet();
+      const deck = getCurrentDeck();
+      const total = getDeckTotalCount(deck);
+      showToast("正在載入高畫質卡圖並產生橫式長圖...");
+
+      const groups = { "寶可夢": [], "訓練家": [], "能量": [] };
+      for (const [cid, count] of Object.entries(deck.cards)) {
+        const card = ALL_CARDS.find(c => c.id === cid);
+        if (!card) continue;
+        const { normStage, name } = parseCardName(card);
+        const cat = detectCategory(card, normStage, name);
+        const key = groups[cat] ? cat : "訓練家";
+        if (mode === "compact") {
+          groups[key].push({ card, name, count });
+        } else {
+          for (let i = 0; i < count; i++) groups[key].push({ card, name, count: 1 });
+        }
+      }
+      const items = [...groups["寶可夢"], ...groups["訓練家"], ...groups["能量"]];
+
+      const isCompact = mode === "compact";
+      const scale = 2;
+      const cols = isCompact ? Math.min(10, Math.max(6, items.length)) : 12;
+      const rows = Math.ceil(items.length / cols);
+      const cardW = (isCompact ? 140 : 120) * scale;
+      const cardH = (isCompact ? 196 : 168) * scale;
+      const labelH = (isCompact ? 34 : 0) * scale;
+      const gapX = 0;
+      const gapY = (isCompact ? 10 : 0) * scale;
+      const padX = (isCompact ? 20 : 12) * scale;
+      const headerH = 54 * scale;
+      const footerH = 56 * scale;
+
+      const canvas = document.createElement("canvas");
+      canvas.width = padX * 2 + cols * cardW + (cols - 1) * gapX;
+      canvas.height = headerH + rows * (cardH + labelH) + Math.max(0, rows - 1) * gapY + footerH;
+      const ctx = canvas.getContext("2d");
+
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = "high";
+
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "#1f2937";
+      ctx.font = `bold ${26 * scale}px -apple-system, 'Noto Sans TC', sans-serif`;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "middle";
+      ctx.fillText(deck.name, padX, headerH / 2);
+
+      ctx.fillStyle = "#be185d";
+      ctx.font = `bold ${22 * scale}px -apple-system, 'Noto Sans TC', sans-serif`;
+      ctx.textAlign = "right";
+      ctx.fillText(`${total} / 60 張`, canvas.width - padX, headerH / 2);
+
+      const fy = canvas.height - footerH / 2;
+      ctx.fillStyle = "#831843";
+      ctx.font = `bold ${24 * scale}px -apple-system, 'Noto Sans TC', sans-serif`;
+      ctx.textAlign = "left";
+      ctx.textBaseline = "middle";
+      ctx.fillText("這副會贏嗎", padX, fy);
+
+      ctx.fillStyle = "#be185d";
+      ctx.font = `bold ${22 * scale}px -apple-system, 'Noto Sans TC', sans-serif`;
+      ctx.textAlign = "right";
+      ctx.fillText(CURRENT_USER_NAME, canvas.width - padX, fy);
+
+      const loadImg = (url) => new Promise((resolve) => {
+        if (!url) return resolve(null);
+        const proxyUrl = `https://images.weserv.nl/?url=${encodeURIComponent(url.replace(/^https?:\/\//, ""))}&q=95`;
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.onload = () => resolve(img);
+        img.onerror = () => resolve(null);
+        img.src = proxyUrl;
+      });
+
+      const imgs = await Promise.all(items.map(it => loadImg(it.card.image || "")));
+
+      for (let i = 0; i < items.length; i++) {
+        const it = items[i];
+        const r = Math.floor(i / cols);
+        const col = i % cols;
+        const x = padX + col * (cardW + gapX);
+        const y = headerH + r * (cardH + labelH + gapY);
+
+        if (imgs[i]) {
+          ctx.drawImage(imgs[i], x, y, cardW, cardH);
+        } else {
+          ctx.fillStyle = "#fbcfe8";
+          ctx.fillRect(x, y, cardW, cardH);
+          ctx.fillStyle = "#831843";
+          ctx.font = `bold ${14 * scale}px sans-serif`;
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(it.name.slice(0, 6), x + cardW / 2, y + cardH / 2);
+        }
+
+        if (isCompact) {
+          const badgeR = 12 * scale;
+          const badgeCx = x + 6 * scale + badgeR;
+          const badgeCy = y + cardH + labelH / 2;
+
+          ctx.beginPath();
+          ctx.arc(badgeCx, badgeCy, badgeR, 0, Math.PI * 2);
+          ctx.fillStyle = "#ec4899";
+          ctx.fill();
+
+          ctx.fillStyle = "#ffffff";
+          ctx.font = `bold ${14 * scale}px -apple-system, 'Noto Sans TC', sans-serif`;
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText(String(it.count), badgeCx, badgeCy + 0.5 * scale);
+
+          ctx.fillStyle = "#500724";
+          ctx.textAlign = "left";
+          ctx.textBaseline = "middle";
+          const nameX = badgeCx + badgeR + 6 * scale;
+          const maxWidth = (x + cardW - 6 * scale) - nameX;
+          let fontSize = 14 * scale;
+          ctx.font = `bold ${fontSize}px -apple-system, 'Noto Sans TC', sans-serif`;
+          while (ctx.measureText(it.name).width > maxWidth && fontSize > 7 * scale) {
+            fontSize -= 0.5 * scale;
+            ctx.font = `bold ${fontSize}px -apple-system, 'Noto Sans TC', sans-serif`;
+          }
+          ctx.fillText(it.name, nameX, badgeCy);
+        }
+      }
+
+      try {
+        _lastExportDataUrl = canvas.toDataURL("image/png");
+        _lastExportFileName = `${deck.name}_${isCompact ? "壓縮" : "展開"}.png`;
+        document.getElementById("previewImgTag").src = _lastExportDataUrl;
+        openSheet("previewImgOverlay", "previewImgSheet");
+      } catch (e) {
+        showToast("圖片產生失敗，請稍後再試");
+      }
+    }
+
+    function copyDeckText() {
+      const deck = getCurrentDeck();
+      const entries = Object.entries(deck.cards);
+      if (entries.length === 0) {
+        showToast("牌組還是空的喔！");
+        return;
+      }
+      const lines = [`【${deck.name}】（共 ${getDeckTotalCount(deck)} 張）`];
+      for (const [cid, count] of entries) {
+        const c = ALL_CARDS.find(x => x.id === cid);
+        const name = c ? parseCardName(c).name : cid;
+        lines.push(`${count} ${name}`);
+      }
+      navigator.clipboard.writeText(lines.join("\n"))
+        .then(() => showToast("已複製純文字牌表！"))
+        .catch(() => showToast("複製失敗，請手動選取"));
+    }
+    function openTextImportSheet() { openSheet("textImportOverlay", "textImportSheet"); }
+    function closeTextImportSheet() { closeSheet("textImportOverlay", "textImportSheet"); }
+
+    function submitTextImport() {
+      const raw = document.getElementById("textImportInput").value;
+      const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+      const deck = getCurrentDeck();
+      let added = 0;
+      const notFound = [];
+
+      for (const line of lines) {
+        let count = 0;
+        let cardText = "";
+
+        let m = line.match(/^(\d+)\s+(.+)$/);
+        if (m) {
+          count = parseInt(m[1], 10);
+          cardText = m[2].trim();
+        } else {
+          m = line.match(/^(.+?)\s*(\d+)\s*張?$/);
+          if (m) {
+            cardText = m[1].trim();
+            count = parseInt(m[2], 10);
+          }
+        }
+        if (!count || !cardText) continue;
+
+        const normTarget = normSearch(cardText);
+        const card = ALL_CARDS.find(c => normSearch(parseCardName(c).name) === normTarget)
+          || ALL_CARDS.find(c => normSearch(parseCardName(c).name).includes(normTarget));
+        if (card) {
+          deck.cards[card.id] = (deck.cards[card.id] || 0) + count;
+          added += count;
+        } else {
+          notFound.push(line);
+        }
+      }
+
+      deck.lastOpened = Date.now();
+      saveDeckData();
+      renderDeckPage();
+      closeTextImportSheet();
+      document.getElementById("textImportInput").value = "";
+
+      if (notFound.length > 0) {
+        alert(`已匯入 ${added} 張卡片。\n\n以下找不到對應卡片：\n` + notFound.join("\n"));
+      } else {
+        showToast(`成功匯入 ${added} 張卡片！`);
+      }
+    }
+
+    async function importOfficialDeckCode() {
+      const code = prompt("請輸入官方牌組代碼（例如 xxx-xxx-xxx）：");
+      if (!code || !code.trim()) return;
+
+      showToast("正在從官網讀取牌組...");
+      try {
+        const res = await fetch(`/.netlify/functions/import-deck?code=${encodeURIComponent(code.trim())}`);
+        const data = await res.json();
+        if (!res.ok || data.error) {
+          showToast(data.error || "匯入失敗");
+          return;
+        }
+        const id = "deck_" + Date.now();
+        deckData.decks.push({
+          id,
+          name: data.name || `牌組 ${code.trim()}`,
+          cards: data.cards,
+          lastOpened: Date.now()
+        });
+        deckData.currentId = id;
+        saveDeckData();
+        renderDeckPage();
+        showToast(`成功匯入「${data.name}」！`);
+      } catch (e) {
+        showToast("無法連線（請確認已部署到 Netlify）");
+      }
+    }
+
+    // ===== 分享連結 =====
+    function copyShareLink() {
+      const deck = getCurrentDeck();
+      if (getDeckTotalCount(deck) === 0) {
+        showToast("牌組還是空的，沒辦法分享喔！");
+        return;
+      }
+      const payload = {
+        n: deck.name,
+        c: deck.cards,
+        u: CURRENT_USER_NAME
+      };
+      const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
+      const shareUrl = `${location.origin}${location.pathname}?share=${encodeURIComponent(encoded)}`;
+      navigator.clipboard.writeText(shareUrl)
+        .then(() => showToast("已複製牌組分享連結！"))
+        .catch(() => prompt("複製下面這串網址給朋友：", shareUrl));
+    }
+
+    function checkSharedDeckFromUrl() {
+      const params = new URLSearchParams(location.search);
+      const raw = params.get("share");
+      if (!raw) return;
+      try {
+        const jsonStr = decodeURIComponent(escape(atob(decodeURIComponent(raw))));
+        const data = JSON.parse(jsonStr);
+        if (!data || !data.c) return;
+        const total = Object.values(data.c).reduce((a, b) => a + b, 0);
+        const listHtml = Object.entries(data.c).map(([cid, cnt]) => {
+          const c = ALL_CARDS.find(x => x.id === cid);
+          return `<span class="inline-block bg-white border border-pink-200 rounded-lg px-2.5 py-1 text-xs text-pink-950 font-bold">${cnt} ${c ? parseCardName(c).name : cid}</span>`;
+        }).join(" ");
+
+        window._pendingSharedDeck = data;
+        document.getElementById("shareSheetBody").innerHTML = `
+          <div class="flex items-center justify-between">
+            <h2 class="text-lg font-extrabold text-pink-950">📩 ${data.n || "朋友分享的牌組"}</h2>
+            <span class="text-sm font-bold text-pink-600">${total} 張</span>
+          </div>
+          <div class="text-xs text-pink-600">分享者：${data.u || "朋友"}</div>
+          <div class="flex flex-wrap gap-1.5 max-h-[45vh] overflow-y-auto">${listHtml}</div>
+          <button onclick="importSharedDeck()" class="w-full py-3.5 rounded-xl bg-pink-500 text-white text-base font-bold shadow active:scale-95">
+            ➕ 一鍵匯入到我的牌組
+          </button>
+        `;
+        openSheet("shareOverlay", "shareSheet");
+      } catch (e) {
+        console.error("分享連結解析失敗:", e);
+      }
+    }
+
+    function importSharedDeck() {
+      const data = window._pendingSharedDeck;
+      if (!data) return;
+      const id = "deck_" + Date.now();
+      deckData.decks.push({
+        id,
+        name: `${data.n || "分享牌組"} (分享)`,
+        cards: { ...data.c },
+        lastOpened: Date.now()
+      });
+      deckData.currentId = id;
+      saveDeckData();
+      closeShareSheet();
+      history.replaceState({}, "", location.pathname);
+      showDeckPage();
+      showToast("已匯入朋友分享的牌組！");
+    }
+
+    function closeShareSheet() {
+      closeSheet("shareOverlay", "shareSheet");
+    }
+
+    // ===== 試抽起手 =====
+    function drawOpeningHand() {
+      const deck = getCurrentDeck();
+      const pool = [];
+      for (const [cid, count] of Object.entries(deck.cards)) {
+        for (let i = 0; i < count; i++) pool.push(cid);
+      }
+      if (pool.length < 7) {
+        showToast("牌組至少要有 7 張牌才能試抽喔！");
+        return;
+      }
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      simHand = pool.slice(0, 7);
+      simLibrary = pool.slice(7);
+      renderHandSimulator();
+    }
+
+    function drawOneMore() {
+      if (simLibrary.length === 0) {
+        showToast("牌庫抽乾囉！");
+        return;
+      }
+      simHand.push(simLibrary.shift());
+      renderHandSimulator();
+    }
+
+    function closeHandSimulator() {
+      document.getElementById("handSimulator").classList.add("hidden");
+    }
+
+    function renderHandSimulator() {
+      const wrap = document.getElementById("handSimulator");
+      const status = document.getElementById("handStatus");
+      const grid = document.getElementById("handCards");
+      wrap.classList.remove("hidden");
+
+      const hasBasic = simHand.some(cid => {
+        const c = ALL_CARDS.find(x => x.id === cid);
+        return c && parseCardName(c).normStage === "基礎";
+      });
+
+      status.className = `text-xs font-bold mb-2 ${hasBasic ? "text-emerald-700" : "text-rose-600"}`;
+      status.textContent = hasBasic
+        ? `✅ 有基礎寶可夢！可正常開局（牌庫剩 ${simLibrary.length} 張）`
+        : `⚠️ 沒有基礎寶可夢，需要重洗（牌庫剩 ${simLibrary.length} 張）`;
+
+      grid.innerHTML = simHand.map(cid => {
+        const c = ALL_CARDS.find(x => x.id === cid);
+        if (!c) return "";
+        return `<img src="${c.image || ''}" title="${parseCardName(c).name}" class="w-full aspect-[5/7] object-cover rounded-lg border border-pink-200 shadow-sm" />`;
+      }).join("");
+    }
+
+    function renderDeckPage() {
+      const select = document.getElementById("deckSelect");
+      const recentDecks = [...deckData.decks]
+        .sort((a, b) => (b.lastOpened || 0) - (a.lastOpened || 0))
+        .slice(0, 10);
+      if (!recentDecks.some(d => d.id === deckData.currentId)) {
+        const cur = getCurrentDeck();
+        if (cur) recentDecks.unshift(cur);
+      }
+      select.innerHTML = recentDecks.map(d =>
+        `<option value="${d.id}" ${d.id === deckData.currentId ? "selected" : ""}>${d.name}</option>`
+      ).join("") + `<option value="__ALL_DECKS__">📂 查看全部牌組（共 ${deckData.decks.length} 副）</option>`;
+
+      const deck = getCurrentDeck();
+      const total = getDeckTotalCount(deck);
+      document.getElementById("deckCountText").textContent = `${total} / 60 張`;
+      document.getElementById("deckProgressBar").style.width = Math.min(100, Math.round((total / 60) * 100)) + "%";
+
+      const groups = { "寶可夢": [], "訓練家": [], "能量": [] };
+      let statP = 0, statT = 0, statE = 0;
+
+      for (const [cid, count] of Object.entries(deck.cards)) {
+        const card = ALL_CARDS.find(c => c.id === cid);
+        if (!card) continue;
+        const { stage, normStage, name } = parseCardName(card);
+        const cat = detectCategory(card, normStage, name);
+        if (cat === "訓練家") { statT += count; groups["訓練家"].push({ cid, card, count, stage, name }); }
+        else if (cat === "能量") { statE += count; groups["能量"].push({ cid, card, count, stage, name }); }
+        else { statP += count; groups["寶可夢"].push({ cid, card, count, stage, name }); }
+      }
+
+      document.getElementById("deckStatPokemon").textContent = `寶可夢：${statP}`;
+      document.getElementById("deckStatTrainer").textContent = `訓練家：${statT}`;
+      document.getElementById("deckStatEnergy").textContent = `能量：${statE}`;
+
+      const STANDARD_MARKS = ["H", "I", "J"];
+      const nonStandardNames = [];
+      let aceCount = 0;
+      for (const [cid, count] of Object.entries(deck.cards)) {
+        const card = ALL_CARDS.find(c => c.id === cid);
+        if (!card) continue;
+        const { name } = parseCardName(card);
+        if (isAceSpec(card)) aceCount += count;
+        if (isBasicEnergy(name)) continue;
+        const m = (card.mark || "").toUpperCase();
+        if (!m || !STANDARD_MARKS.includes(m)) {
+          nonStandardNames.push(`${name}${m ? `(${m})` : "(無標)"}`);
+        }
+      }
+      const legalEl = document.getElementById("deckLegalBadge");
+      if (legalEl) {
+        if (total === 0) {
+          legalEl.className = "mt-2.5 pt-2 border-t border-pink-100 text-xs font-bold text-pink-400";
+          legalEl.textContent = "標準賽制檢查（H/I/J）：尚未加入卡片";
+        } else if (nonStandardNames.length === 0 && aceCount <= 1) {
+          legalEl.className = "mt-2.5 pt-2 border-t border-pink-100 text-xs font-bold text-emerald-600";
+          legalEl.textContent = `✅ 符合 2026 標準環境（H / I / J）${aceCount === 1 ? " ・ ACE SPEC 1/1" : ""}`;
+        } else {
+          const issues = [];
+          if (nonStandardNames.length > 0) issues.push(`非標準卡：${[...new Set(nonStandardNames)].slice(0, 3).join("、")}${nonStandardNames.length > 3 ? "…" : ""}`);
+          if (aceCount > 1) issues.push(`ACE SPEC 超過 1 張（目前 ${aceCount} 張）`);
+          legalEl.className = "mt-2.5 pt-2 border-t border-pink-100 text-xs font-bold text-rose-600";
+          legalEl.textContent = `⚠️ ${issues.join(" ｜ ")}`;
+        }
+      }
+
+      const previewWrap = document.getElementById("deckPreviewWrap");
+      const previewGrid = document.getElementById("deckPreviewGrid");
+      const previewCount = document.getElementById("deckPreviewCount");
+      const orderedCards = [...groups["寶可夢"], ...groups["訓練家"], ...groups["能量"]];
+
+      if (orderedCards.length === 0) {
+        previewWrap.classList.add("hidden");
+      } else {
+        previewWrap.classList.remove("hidden");
+        previewCount.textContent = `${total} 張`;
+        const flatImgs = [];
+        for (const { cid, card, count, name } of orderedCards) {
+          for (let i = 0; i < count; i++) {
+            flatImgs.push(`<img src="${card.image || ''}" title="${name}" onclick="openDetailSheet('${cid}')" class="w-full aspect-[5/7] object-cover rounded-[2px] cursor-pointer active:scale-95 transition" />`);
+          }
+        }
+        previewGrid.innerHTML = flatImgs.join("");
+      }
+
+      const listEl = document.getElementById("deckList");
+      if (total === 0) {
+        listEl.innerHTML = `<div class="text-center py-14 text-sm text-pink-600 bg-white/70 rounded-2xl border border-dashed border-pink-300 leading-relaxed">這副牌組還是空的！<br>按左上角「← 返回卡表」，點卡片右上角的「＋」就能加入囉。</div>`;
+        return;
+      }
+
+      const sectionHtml = Object.entries(groups).map(([title, items]) => {
+        if (items.length === 0) return "";
+        const sum = items.reduce((a, b) => a + b.count, 0);
+        const rows = items.map(({ cid, card, count, stage, name }) => `
+          <div class="bg-white border border-pink-200 rounded-xl p-2.5 flex items-center gap-2.5 shadow-sm">
+            <img src="${card.image || ''}" onclick="openDetailSheet('${cid}')" class="w-12 h-16 object-cover rounded-lg border border-pink-100 cursor-pointer shrink-0" />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-1.5">
+                ${stage ? `<span class="text-xs px-1.5 py-0.5 rounded bg-pink-100 text-pink-800 shrink-0 font-bold">${stage}</span>` : ""}
+                <div class="text-sm font-bold text-pink-950 truncate">${name}</div>
+              </div>
+              <div class="text-xs text-pink-500 mt-0.5">ID: ${cid}${card.mark ? ` ・ ${card.mark} 標` : ""}</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button onclick="removeCardFromDeck('${cid}', event)" class="w-8 h-8 rounded-lg bg-pink-100 text-pink-800 font-bold text-base active:scale-95">－</button>
+              <span class="w-6 text-center text-sm font-extrabold text-pink-950">${count}</span>
+              <button onclick="addCardToDeck('${cid}', event)" class="w-8 h-8 rounded-lg bg-pink-500 text-white font-bold text-base active:scale-95">＋</button>
+            </div>
+          </div>
+        `).join("");
+
+        return `
+          <section class="space-y-2">
+            <div class="flex items-center justify-between px-1">
+              <h2 class="text-sm font-extrabold text-pink-900">${title}</h2>
+              <span class="text-xs font-bold text-pink-600">${sum} 張</span>
+            </div>
+            <div class="space-y-2">${rows}</div>
+          </section>
+        `;
+      }).join("");
+
+      listEl.innerHTML = sectionHtml;
+    }
+
+    // ===== 卡片解析與分類 =====
+    function parseCardName(card) {
+      let stage = (card.stage || "").trim();
+      let name = (card.name || "").trim();
+      if (!stage) {
+        for (const s of STAGES_LIST) {
+          if (name.startsWith(s)) {
+            stage = s;
+            name = name.slice(s.length).trim();
+            break;
+          }
+        }
+      }
+      const normStage = stage.replace("一階", "1階").replace("二階", "2階");
+      return { stage, normStage, name };
+    }
+
+    function detectCategory(card, normStage, name) {
+      if (card.category && card.category !== "寶可夢") return card.category;
+      if (normStage || card.hp) return "寶可夢";
+      if (name.endsWith("能量")) return "能量";
+      return "訓練家";
+    }
+
+    function buildFilterChips() {
+      const renderGroup = (containerId, options, key) => {
+        const el = document.getElementById(containerId);
+        el.innerHTML = options.map(opt => {
+          const active = state[key] === opt;
+          return `<button onclick="setFilter('${key}', '${opt}')" class="text-sm px-3.5 py-2 rounded-full border transition active:scale-95 ${
+            active ? "bg-pink-500 text-white border-pink-500 font-bold" : "bg-white text-pink-900 border-pink-300"
+          }">${opt}</button>`;
+        }).join("");
+      };
+      renderGroup("markChips", MARKS, "mark");
+      renderGroup("stageChips", STAGE_FILTERS, "stage");
+      renderGroup("typeChips", TYPES, "type");
+    }
+
+    function setFilter(key, value) {
+      state[key] = value;
+      buildFilterChips();
+      applyFilters();
+    }
+
+    function setCategory(cat) {
+      state.category = cat;
+      document.querySelectorAll(".cat-btn").forEach(btn => {
+        const active = btn.dataset.cat === cat;
+        btn.className = `cat-btn flex-1 py-2 text-sm active:scale-95 transition ${
+          active ? "font-bold text-pink-600" : "font-medium text-pink-400"
+        }`;
+      });
+      applyFilters();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function resetAllFilters() {
+      state.mark = "全部";
+      state.stage = "全部";
+      state.type = "全部";
+      state.category = "全部";
+      state.query = "";
+      document.getElementById("searchInput").value = "";
+      setCategory("全部");
+      buildFilterChips();
+      applyFilters();
+    }
+
+    function clearSearchQuery() {
+      state.query = "";
+      document.getElementById("searchInput").value = "";
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const q = normSearch(state.query);
+      filteredCards = ALL_CARDS.filter(card => {
+        const { stage, normStage, name } = parseCardName(card);
+        const cat = detectCategory(card, normStage, name);
+        if (state.category !== "全部" && cat !== state.category) return false;
+        if (state.mark !== "全部" && (card.mark || "").toUpperCase() !== state.mark) return false;
+        if (state.stage !== "全部" && normStage !== state.stage) return false;
+        if (state.type !== "全部" && !(card.type || "").includes(state.type)) return false;
+        if (q) {
+          const effectsText = (card.effects || []).map(e => `${e.title || ""} ${e.text || ""}`).join(" ");
+          const hay = normSearch(`${name} ${stage} ${cat} ${card.type || ""} ${card.mark || ""} ${effectsText}`);
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const banner = document.getElementById("searchBanner");
+      if (state.query.trim()) {
+        banner.classList.remove("hidden");
+        document.getElementById("searchReasonText").textContent = `關鍵字「${state.query}」，共找到 ${filteredCards.length} 張卡片`;
+      } else {
+        banner.classList.add("hidden");
+      }
+
+      displayCount = PAGE_SIZE;
+      renderActiveBar();
+      renderCards();
+    }
+
+    function renderActiveBar() {
+      const bar = document.getElementById("activeFiltersBar");
+      const badge = document.getElementById("filterBadge");
+      const tags = [];
+      let count = 0;
+      if (state.mark !== "全部") { tags.push({ key: "mark", label: `標記: ${state.mark}` }); count++; }
+      if (state.stage !== "全部") { tags.push({ key: "stage", label: state.stage }); count++; }
+      if (state.type !== "全部") { tags.push({ key: "type", label: `屬性: ${state.type}` }); count++; }
+      if (count > 0) { badge.textContent = count; badge.classList.remove("hidden"); }
+      else { badge.classList.add("hidden"); }
+      if (tags.length === 0) { bar.classList.add("hidden"); bar.innerHTML = ""; return; }
+      bar.classList.remove("hidden");
+      bar.innerHTML = tags.map(t => `
+        <button onclick="setFilter('${t.key}', '全部')" class="shrink-0 text-xs px-3 py-1.5 rounded-full bg-pink-500 text-white font-bold flex items-center gap-1 active:scale-95">
+          <span>${t.label}</span><span class="opacity-80">×</span>
+        </button>
+      `).join("");
+    }
+
+    function renderCards() {
+      const grid = document.getElementById("cardGrid");
+      const empty = document.getElementById("emptyState");
+      const countEl = document.getElementById("resultCount");
+      const moreWrap = document.getElementById("loadMoreWrap");
+
+      countEl.textContent = `${filteredCards.length} 張`;
+      if (filteredCards.length === 0) {
+        grid.innerHTML = "";
+        empty.textContent = ALL_CARDS.length === 0 ? "讀取 cards.json 中..." : "找不到符合條件的卡片";
+        empty.classList.remove("hidden");
+        moreWrap.classList.add("hidden");
+        return;
+      }
+
+      empty.classList.add("hidden");
+      const deck = getCurrentDeck();
+      const slice = filteredCards.slice(0, displayCount);
+
+      grid.innerHTML = slice.map(card => {
+        const { stage, name } = parseCardName(card);
+        const cnt = deck.cards[card.id] || 0;
+        return `
+          <div onclick="openDetailSheet('${card.id}')" class="relative bg-white rounded-xl overflow-hidden border border-pink-200 shadow-sm active:scale-[0.98] transition cursor-pointer">
+            <img src="${card.image || ''}" alt="${name}" loading="lazy" class="w-full aspect-[5/7] object-cover bg-pink-50" />
+            <button onclick="addCardToDeck('${card.id}', event)" class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-pink-500/95 text-white text-xs font-bold shadow-md flex items-center justify-center active:scale-90">
+              ${cnt > 0 ? cnt : "＋"}
+            </button>
+            <div class="p-1.5">
+              <div class="flex items-center gap-0.5">
+                ${stage ? `<span class="text-[10px] px-1 py-0.5 rounded bg-pink-100 text-pink-800 shrink-0 font-bold leading-none">${stage}</span>` : ""}
+                <div class="text-[11px] font-bold text-pink-950 truncate">${name}</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      moreWrap.classList.toggle("hidden", filteredCards.length <= displayCount);
+    }
+
+    function showMore() {
+      displayCount += PAGE_SIZE;
+      renderCards();
+    }
+
+    // ===== Bottom Sheet 控制 =====
+    function openSheet(overlayId, sheetId) {
+      const ov = document.getElementById(overlayId);
+      const sh = document.getElementById(sheetId);
+      ov.classList.remove("hidden");
+      sh.classList.remove("hidden");
+      requestAnimationFrame(() => {
+        ov.classList.remove("opacity-0");
+        sh.classList.add("sheet-open");
+      });
+    }
+
+    function closeSheet(overlayId, sheetId) {
+      const ov = document.getElementById(overlayId);
+      const sh = document.getElementById(sheetId);
+      ov.classList.add("opacity-0");
+      sh.classList.remove("sheet-open");
+      setTimeout(() => {
+        ov.classList.add("hidden");
+        sh.classList.add("hidden");
+      }, 220);
+    }
+
+    function openFilterSheet() { buildFilterChips(); openSheet("filterOverlay", "filterSheet"); }
+    function closeFilterSheet() { closeSheet("filterOverlay", "filterSheet"); }
+    function openSearchSheet() { openSheet("searchOverlay", "searchSheet"); }
+    function closeSearchSheet() { closeSheet("searchOverlay", "searchSheet"); }
+
+    function runSearch(keyword) {
+      state.query = keyword;
+      document.getElementById("searchInput").value = keyword;
+      closeSearchSheet();
+      applyFilters();
+    }
+
+    function submitSearchInput() {
+      runSearch(document.getElementById("searchInput").value.trim());
+    }
+
+    function openDetailSheet(cardId) {
+      const card = ALL_CARDS.find(c => c.id === cardId);
+      if (!card) return;
+      const { stage, name } = parseCardName(card);
+      const deck = getCurrentDeck();
+      const cnt = deck.cards[cardId] || 0;
+      const effectsHtml = (card.effects || [])
+        .filter(e => !(e.title || "").includes("官方資料連結") && !(e.text || "").includes("點擊可查看官方卡片資訊"))
+        .map(e => `
+        <div class="bg-white rounded-xl p-3 border border-pink-200">
+          <div class="flex items-center justify-between text-sm font-bold text-pink-950">
+            <span>${e.title || ""}</span>
+            ${e.damage ? `<span class="text-rose-600">${e.damage}</span>` : ""}
+          </div>
+          ${e.text ? `<div class="text-xs text-pink-800 mt-1.5 leading-relaxed">${e.text}</div>` : ""}
+        </div>
+      `).join("");
+
+      document.getElementById("detailContent").innerHTML = `
+        <div class="flex gap-3 items-start mb-3">
+          <img src="${card.image || ''}" class="w-28 aspect-[5/7] object-cover rounded-xl border border-pink-200 shadow-sm shrink-0" />
+          <div class="flex-1 min-w-0 space-y-1.5">
+            <h3 class="text-lg font-extrabold text-pink-950">${name}</h3>
+            <div class="flex flex-wrap gap-1.5 text-xs font-bold">
+              ${card.mark ? `<span class="px-2 py-0.5 rounded bg-pink-200 text-pink-900">${card.mark} 標</span>` : ""}
+              ${stage ? `<span class="px-2 py-0.5 rounded bg-rose-100 text-rose-800">${stage}</span>` : ""}
+              ${card.type ? `<span class="px-2 py-0.5 rounded bg-pink-100 text-pink-800">${card.type}</span>` : ""}
+              ${card.hp ? `<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800">HP ${card.hp}</span>` : ""}
+            </div>
+            <div class="pt-2 flex items-center gap-2">
+              <button onclick="removeCardFromDeck('${cardId}', event)" class="w-9 h-9 rounded-lg bg-pink-200 text-pink-900 font-bold text-base active:scale-95">－</button>
+              <span class="text-base font-extrabold text-pink-950 w-7 text-center">${cnt}</span>
+              <button onclick="addCardToDeck('${cardId}', event)" class="w-9 h-9 rounded-lg bg-pink-500 text-white font-bold text-base active:scale-95">＋</button>
+            </div>
+          </div>
+        </div>
+        <div class="space-y-2">${effectsHtml}</div>
+      `;
+      openSheet("detailOverlay", "detailSheet");
+    }
+
+    function closeDetailSheet() { closeSheet("detailOverlay", "detailSheet"); }
+
+    async function loadCards() {
+      loadDeckData();
+      updateDeckBadge();
+      const countEl = document.getElementById("resultCount");
+      try {
+        const res = await fetch("./cards.json");
+        ALL_CARDS = await res.json();
+      } catch (e) {
+        countEl.textContent = "讀取失敗";
+        document.getElementById("emptyState").textContent = "無法讀取 cards.json，請確認檔案位置。";
+        document.getElementById("emptyState").classList.remove("hidden");
+        return;
+      }
+      applyFilters();
+      checkSharedDeckFromUrl();
+    }
+
+    loadCards();
+  </script>
+</body>
+</html>
