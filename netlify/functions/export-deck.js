@@ -37,60 +37,115 @@ export async function handler(event) {
     };
   }
 
-  // 組成 form-urlencoded 格式：deckData[0][cardId]=...
-  const params = new URLSearchParams();
-  deck.forEach((item, idx) => {
-    params.append(`deckData[${idx}][cardId]`, String(item.cardId));
-    params.append(`deckData[${idx}][cardName]`, String(item.cardName || ""));
-    params.append(`deckData[${idx}][count]`, String(item.count));
-  });
-
   const baseHeaders = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
-    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
     "Origin": "https://asia.pokemon-card.com",
     "Referer": "https://asia.pokemon-card.com/tw/deck-build/",
   };
 
+  // 小工具：把多個 Set-Cookie 合併成單一 Cookie header
+  function mergeCookies(existingCookieStr, res) {
+    const map = new Map();
+    if (existingCookieStr) {
+      existingCookieStr.split(";").forEach((pair) => {
+        const idx = pair.indexOf("=");
+        if (idx > 0) map.set(pair.slice(0, idx).trim(), pair.slice(idx + 1).trim());
+      });
+    }
+    const rawList = typeof res.headers.getSetCookie === "function"
+      ? res.headers.getSetCookie()
+      : (res.headers.get("set-cookie") ? [res.headers.get("set-cookie")] : []);
+
+    rawList.forEach((raw) => {
+      const firstPart = raw.split(";")[0];
+      const idx = firstPart.indexOf("=");
+      if (idx > 0) map.set(firstPart.slice(0, idx).trim(), firstPart.slice(idx + 1).trim());
+    });
+
+    return Array.from(map.entries()).map(([k, v]) => `${k}=${v}`).join("; ");
+  }
+
   try {
-    // 步驟 1：先呼叫 beforecheck/ 驗證並取得 Cookie
+    // 步驟 1：先 GET 官網牌組構築頁，取得 Cookie 與 CSRF token
+    const pageRes = await fetch("https://asia.pokemon-card.com/tw/deck-build/", {
+      method: "GET",
+      headers: {
+        ...baseHeaders,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+      },
+    });
+    const pageHtml = await pageRes.text();
+    let cookieJar = mergeCookies("", pageRes);
+
+    // 嘗試從 HTML 中擷取 token（支援 input[name="token"]、data-token 或 JS 變數）
+    let token = "";
+    const tokenPatterns = [
+      /name=["']token["'][^>]*value=["']([^"']+)["']/i,
+      /value=["']([^"']+)["'][^>]*name=["']token["']/i,
+      /"token"\s*:\s*"([^"]+)"/i,
+      /data-token=["']([^"']+)["']/i,
+    ];
+    for (const pattern of tokenPatterns) {
+      const m = pageHtml.match(pattern);
+      if (m && m[1]) {
+        token = m[1];
+        break;
+      }
+    }
+
+    // 步驟 2：先送 beforecheck/ 驗證（維持與瀏覽器一致的流程）
+    const checkParams = new URLSearchParams();
+    deck.forEach((item, idx) => {
+      checkParams.append(`deckData[${idx}][cardId]`, String(item.cardId));
+      checkParams.append(`deckData[${idx}][cardName]`, String(item.cardName || ""));
+      checkParams.append(`deckData[${idx}][count]`, String(item.count));
+    });
+
     const checkRes = await fetch("https://asia.pokemon-card.com/tw/deck-build/beforecheck/", {
       method: "POST",
       headers: {
         ...baseHeaders,
         "Accept": "application/json, text/javascript, */*; q=0.01",
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
         "X-Requested-With": "XMLHttpRequest",
+        ...(cookieJar ? { Cookie: cookieJar } : {}),
       },
-      body: params.toString(),
+      body: checkParams.toString(),
     });
-
-    const checkCookies = checkRes.headers.get("set-cookie") || "";
+    cookieJar = mergeCookies(cookieJar, checkRes);
     const checkText = await checkRes.text();
 
-    // 步驟 2：呼叫 register/ 真正註冊牌組並抓取 302 導向網址中的 deckCode
-    const regHeaders = {
-      ...baseHeaders,
-      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-    };
-    if (checkCookies) regHeaders["Cookie"] = checkCookies;
+    // 步驟 3：送出 register/（使用 token + JSON 字串格式的 deckData）
+    const deckJsonArray = deck.map((item) => ({
+      cardId: String(item.cardId),
+      cardName: String(item.cardName || ""),
+      count: String(item.count),
+    }));
+
+    const regParams = new URLSearchParams();
+    if (token) regParams.append("token", token);
+    regParams.append("deckData", JSON.stringify(deckJsonArray));
 
     const regRes = await fetch("https://asia.pokemon-card.com/tw/deck-build/register/", {
       method: "POST",
-      headers: regHeaders,
-      body: params.toString(),
-      redirect: "manual", // 攔截 302 重新導向，直接從 Location 拿 deckCode
+      headers: {
+        ...baseHeaders,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Content-Type": "application/x-www-form-urlencoded",
+        ...(cookieJar ? { Cookie: cookieJar } : {}),
+      },
+      body: regParams.toString(),
+      redirect: "manual",
     });
 
+    cookieJar = mergeCookies(cookieJar, regRes);
     const location = regRes.headers.get("location") || "";
-    const regCookies = regRes.headers.get("set-cookie") || checkCookies;
 
     let deckCode = null;
-    // 從 302 Location（例如 code/?deckCode=PYtRUm-ZroALx-lqLTwm）擷取代碼
     const locMatch = location.match(/([A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6})/);
     if (locMatch) deckCode = locMatch[1];
 
-    // 萬一沒有 302，改從回應網址或內容中尋找代碼
     let regText = "";
     if (!deckCode) {
       const urlMatch = (regRes.url || "").match(/([A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6})/);
@@ -108,7 +163,8 @@ export async function handler(event) {
         statusCode: 422,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          error: "官網 register 沒有回傳牌組代碼（可能需要額外欄位）",
+          error: "官網 register 沒有回傳牌組代碼",
+          foundToken: Boolean(token),
           regStatus: regRes.status,
           location,
           checkPreview: checkText.slice(0, 200),
@@ -117,22 +173,21 @@ export async function handler(event) {
       };
     }
 
-    // 步驟 3：通知官網產生牌組預覽圖 deck-image/
+    // 步驟 4：通知官網產生牌組預覽圖 deck-image/
     let thumbUrl = `https://asia.pokemon-card.com/tw/deck-img/${deckCode}.png`;
     try {
       const imgParams = new URLSearchParams();
       imgParams.append("deckCode", deckCode);
 
-      const imgHeaders = {
-        ...baseHeaders,
-        "Accept": "application/json, text/javascript, */*; q=0.01",
-        "X-Requested-With": "XMLHttpRequest",
-      };
-      if (regCookies) imgHeaders["Cookie"] = regCookies;
-
       const imgRes = await fetch("https://asia.pokemon-card.com/tw/deck-build/deck-image/", {
         method: "POST",
-        headers: imgHeaders,
+        headers: {
+          ...baseHeaders,
+          "Accept": "application/json, text/javascript, */*; q=0.01",
+          "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+          "X-Requested-With": "XMLHttpRequest",
+          ...(cookieJar ? { Cookie: cookieJar } : {}),
+        },
         body: imgParams.toString(),
       });
 
