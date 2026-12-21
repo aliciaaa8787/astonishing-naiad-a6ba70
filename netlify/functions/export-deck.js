@@ -1,6 +1,5 @@
 // netlify/functions/export-deck.js
 export async function handler(event) {
-  // 只允許 POST
   if (event.httpMethod !== "POST") {
     return {
       statusCode: 405,
@@ -20,7 +19,6 @@ export async function handler(event) {
     };
   }
 
-  // 前端傳進來的格式：{ deck: [{ cardId: "19363", cardName: "超級袋獸ex", count: 4 }, ...] }
   const deck = Array.isArray(bodyData.deck) ? bodyData.deck : [];
   if (deck.length === 0) {
     return {
@@ -47,41 +45,62 @@ export async function handler(event) {
     params.append(`deckData[${idx}][count]`, String(item.count));
   });
 
-  const commonHeaders = {
+  const baseHeaders = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-    "Accept": "application/json, text/javascript, */*; q=0.01",
     "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
     "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
     "Origin": "https://asia.pokemon-card.com",
     "Referer": "https://asia.pokemon-card.com/tw/deck-build/",
-    "X-Requested-With": "XMLHttpRequest",
   };
 
   try {
-    // 步驟 1：送出牌組到 beforecheck/ 產生官方代碼
+    // 步驟 1：先呼叫 beforecheck/ 驗證並取得 Cookie
     const checkRes = await fetch("https://asia.pokemon-card.com/tw/deck-build/beforecheck/", {
       method: "POST",
-      headers: commonHeaders,
+      headers: {
+        ...baseHeaders,
+        "Accept": "application/json, text/javascript, */*; q=0.01",
+        "X-Requested-With": "XMLHttpRequest",
+      },
       body: params.toString(),
     });
 
+    const checkCookies = checkRes.headers.get("set-cookie") || "";
     const checkText = await checkRes.text();
-    const cookies = checkRes.headers.get("set-cookie") || "";
 
-    // 嘗試從回應文字（JSON 或 HTML）中找出官方代碼格式 XXXXXX-XXXXXX-XXXXXX
+    // 步驟 2：呼叫 register/ 真正註冊牌組並抓取 302 導向網址中的 deckCode
+    const regHeaders = {
+      ...baseHeaders,
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    };
+    if (checkCookies) regHeaders["Cookie"] = checkCookies;
+
+    const regRes = await fetch("https://asia.pokemon-card.com/tw/deck-build/register/", {
+      method: "POST",
+      headers: regHeaders,
+      body: params.toString(),
+      redirect: "manual", // 攔截 302 重新導向，直接從 Location 拿 deckCode
+    });
+
+    const location = regRes.headers.get("location") || "";
+    const regCookies = regRes.headers.get("set-cookie") || checkCookies;
+
     let deckCode = null;
-    try {
-      const checkJson = JSON.parse(checkText);
-      if (checkJson.deckCode) deckCode = checkJson.deckCode;
-      else if (checkJson.code) deckCode = checkJson.code;
-      else if (checkJson.data?.deckCode) deckCode = checkJson.data.deckCode;
-    } catch {
-      // 不是純 JSON 就用正則找
-    }
+    // 從 302 Location（例如 code/?deckCode=PYtRUm-ZroALx-lqLTwm）擷取代碼
+    const locMatch = location.match(/([A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6})/);
+    if (locMatch) deckCode = locMatch[1];
 
+    // 萬一沒有 302，改從回應網址或內容中尋找代碼
+    let regText = "";
     if (!deckCode) {
-      const match = checkText.match(/([A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6})/);
-      if (match) deckCode = match[1];
+      const urlMatch = (regRes.url || "").match(/([A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6})/);
+      if (urlMatch) {
+        deckCode = urlMatch[1];
+      } else {
+        regText = await regRes.text();
+        const bodyMatch = regText.match(/([A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6})/);
+        if (bodyMatch) deckCode = bodyMatch[1];
+      }
     }
 
     if (!deckCode) {
@@ -89,21 +108,27 @@ export async function handler(event) {
         statusCode: 422,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          error: "官網 beforecheck 沒有回傳牌組代碼（可能需要額外欄位或 Cookie）",
-          status: checkRes.status,
-          preview: checkText.slice(0, 500),
+          error: "官網 register 沒有回傳牌組代碼（可能需要額外欄位）",
+          regStatus: regRes.status,
+          location,
+          checkPreview: checkText.slice(0, 200),
+          regPreview: regText.slice(0, 400),
         }),
       };
     }
 
-    // 步驟 2：通知官網產生牌組預覽圖 deck-image/
+    // 步驟 3：通知官網產生牌組預覽圖 deck-image/
     let thumbUrl = `https://asia.pokemon-card.com/tw/deck-img/${deckCode}.png`;
     try {
       const imgParams = new URLSearchParams();
       imgParams.append("deckCode", deckCode);
 
-      const imgHeaders = { ...commonHeaders };
-      if (cookies) imgHeaders["Cookie"] = cookies;
+      const imgHeaders = {
+        ...baseHeaders,
+        "Accept": "application/json, text/javascript, */*; q=0.01",
+        "X-Requested-With": "XMLHttpRequest",
+      };
+      if (regCookies) imgHeaders["Cookie"] = regCookies;
 
       const imgRes = await fetch("https://asia.pokemon-card.com/tw/deck-build/deck-image/", {
         method: "POST",
@@ -111,13 +136,12 @@ export async function handler(event) {
         body: imgParams.toString(),
       });
 
-      const imgText = await imgRes.text();
-      const imgJson = JSON.parse(imgText);
+      const imgJson = await imgRes.json();
       if (imgJson?.success?.thumbUrl) {
         thumbUrl = imgJson.success.thumbUrl;
       }
     } catch {
-      // 產生圖片失敗不影響代碼回傳，維持預設縮圖網址
+      // 產生圖片失敗不影響代碼回傳
     }
 
     return {
