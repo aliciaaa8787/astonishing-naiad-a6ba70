@@ -1,18 +1,25 @@
-// netlify/functions/import-deck.js
-export async function handler(event) {
-  const rawCode = (event.queryStringParameters?.code || "").trim();
-  const debugMode = event.queryStringParameters?.debug === "1";
+// functions/api/import-deck.js
+
+function jsonResponse(data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "Content-Type": "application/json" },
+  });
+}
+
+export async function onRequest(context) {
+  const { request } = context;
+  const reqUrl = new URL(request.url);
+
+  const rawCode = (reqUrl.searchParams.get("code") || "").trim();
+  const debugMode = reqUrl.searchParams.get("debug") === "1";
 
   // 允許使用者不小心貼整串網址，自動擷取最後的代碼
   const codeMatch = rawCode.match(/([A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6})/);
   const code = codeMatch ? codeMatch[1] : rawCode;
 
   if (!code) {
-    return {
-      statusCode: 400,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ error: "請提供牌組代碼" }),
-    };
+    return jsonResponse({ error: "請提供牌組代碼" }, 400);
   }
 
   // 台灣寶可夢官方牌組確認頁面網址
@@ -28,11 +35,7 @@ export async function handler(event) {
     });
 
     if (!res.ok) {
-      return {
-        statusCode: 404,
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ error: `找不到此牌組代碼（官網回傳 ${res.status}）` }),
-      };
+      return jsonResponse({ error: `找不到此牌組代碼（官網回傳 ${res.status}）` }, 404);
     }
 
     const html = await res.text();
@@ -94,27 +97,18 @@ export async function handler(event) {
         : html.slice(0, 800);
 
       if (total === 0) {
-        return {
-          statusCode: 422,
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
+        return jsonResponse(
+          {
             error: "有連到官網，但解析不到卡片清單",
             debug: { htmlLength: html.length, hasDetail, hasTwPng, snippet },
-          }),
-        };
+          },
+          422
+        );
       }
     }
 
-    return {
-      statusCode: 200,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name, cards, total }),
-    };
+    return jsonResponse({ name, cards, total });
   } catch (err) {
-    return {
-      statusCode: 500,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ error: `伺服器錯誤：${err.message}` }),
-    };
+    return jsonResponse({ error: `伺服器錯誤：${err.message}` }, 500);
   }
 }
