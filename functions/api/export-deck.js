@@ -1,40 +1,36 @@
-// netlify/functions/export-deck.js
-export async function handler(event) {
-  if (event.httpMethod !== "POST") {
-    return {
-      statusCode: 405,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ error: "Method Not Allowed" }),
-    };
+// functions/api/export-deck.js
+
+function jsonResponse(data, status = 200) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "Content-Type": "application/json" },
+  });
+}
+
+// Cloudflare Pages Functions 只接受 POST 時可以直接匯出 onRequestPost
+// 若要對非 POST 回傳 405，則匯出 onRequest 並自行檢查 method
+export async function onRequest(context) {
+  const { request } = context;
+
+  if (request.method !== "POST") {
+    return jsonResponse({ error: "Method Not Allowed" }, 405);
   }
 
   let bodyData;
   try {
-    bodyData = JSON.parse(event.body || "{}");
+    bodyData = await request.json();
   } catch {
-    return {
-      statusCode: 400,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ error: "請求格式錯誤，請傳送 JSON" }),
-    };
+    return jsonResponse({ error: "請求格式錯誤，請傳送 JSON" }, 400);
   }
 
-  const deck = Array.isArray(bodyData.deck) ? bodyData.deck : [];
+  const deck = Array.isArray(bodyData?.deck) ? bodyData.deck : [];
   if (deck.length === 0) {
-    return {
-      statusCode: 400,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ error: "牌組是空的，無法產生代碼" }),
-    };
+    return jsonResponse({ error: "牌組是空的，無法產生代碼" }, 400);
   }
 
   const total = deck.reduce((sum, item) => sum + (parseInt(item.count, 10) || 0), 0);
   if (total !== 60) {
-    return {
-      statusCode: 400,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ error: `牌組總張數必須為 60 張（目前為 ${total} 張）` }),
-    };
+    return jsonResponse({ error: `牌組總張數必須為 60 張（目前為 ${total} 張）` }, 400);
   }
 
   const baseHeaders = {
@@ -159,18 +155,17 @@ export async function handler(event) {
     }
 
     if (!deckCode) {
-      return {
-        statusCode: 422,
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
+      return jsonResponse(
+        {
           error: "官網 register 沒有回傳牌組代碼",
           foundToken: Boolean(token),
           regStatus: regRes.status,
           location,
           checkPreview: checkText.slice(0, 200),
           regPreview: regText.slice(0, 400),
-        }),
-      };
+        },
+        422
+      );
     }
 
     // 步驟 4：通知官網產生牌組預覽圖 deck-image/
@@ -199,20 +194,12 @@ export async function handler(event) {
       // 產生圖片失敗不影響代碼回傳
     }
 
-    return {
-      statusCode: 200,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        deckCode,
-        thumbUrl,
-        recipeUrl: `https://asia.pokemon-card.com/tw/deck-build/recipe/${deckCode}/`,
-      }),
-    };
+    return jsonResponse({
+      deckCode,
+      thumbUrl,
+      recipeUrl: `https://asia.pokemon-card.com/tw/deck-build/recipe/${deckCode}/`,
+    });
   } catch (err) {
-    return {
-      statusCode: 500,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ error: `伺服器錯誤：${err.message}` }),
-    };
+    return jsonResponse({ error: `伺服器錯誤：${err.message}` }, 500);
   }
 }
